@@ -6,7 +6,7 @@
     "last_release_date": "2026-11-20",
     "cadence": "monthly",
     "next_expected_window": "based on release_lag_days metadata",
-    "observations_emitted": 4,
+    "observations_emitted": 2,
     "error_message": null
   },
   {
@@ -42,11 +42,11 @@
   {
     "dataset_code": "vahan_vehicle_registrations",
     "status": "success",
-    "last_successful_period": "2026-10",
+    "last_successful_period": "2026-11",
     "last_release_date": null,
     "cadence": "monthly",
     "next_expected_window": "based on release_lag_days metadata",
-    "observations_emitted": 44,
+    "observations_emitted": 46,
     "error_message": null
   },
   {
