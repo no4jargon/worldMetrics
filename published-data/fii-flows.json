@@ -1367,6 +1367,12 @@
       "buy": 75861.33,
       "sell": 69555.96,
       "net": 6305.37
+    },
+    {
+      "date": "2026-12-02",
+      "buy": 18495.01,
+      "sell": 17206.61,
+      "net": 1288.4
     }
   ],
   "source_name": "NSE",
@@ -1374,16 +1380,16 @@
   "scope": "Combined NSE, BSE and MSEI equity cash market",
   "unit": "₹ crore",
   "is_provisional": true,
-  "last_checked_at": "2026-12-01T05:40:19.102731+00:00",
-  "last_success_at": "2026-12-01T05:40:19.102731+00:00",
+  "last_checked_at": "2026-12-02T13:02:08.841922+00:00",
+  "last_success_at": "2026-12-02T13:02:08.841922+00:00",
   "error": null,
   "status": "available",
   "coverage_start": "2025-11-03",
-  "coverage_end": "2026-11-30",
+  "coverage_end": "2026-12-02",
   "refresh_status": "success",
   "data_url": "https://www.nseindia.com/api/fiidiiTradeReact",
   "history_source_url": "https://groww.in/fii-dii-data",
-  "history_note": "Historical daily exchange cash-market figures are mirrored by Groww; overlapping observations were checked against NSE. Latest values come directly from NSE. Some historical months have missing or unverified sessions and are marked partial.",
+  "history_note": "Historical daily exchange cash-market figures are mirrored by Groww; overlapping observations were checked against NSE. Latest values come directly from NSE. Some historical months have missing or unverified sessions and are marked partial. Latest historical backfill was unavailable or unverified; previously cached history is retained.",
   "history_source_name": "Groww",
   "history_verified": true,
   "history_complete_months": [
@@ -1441,6 +1447,7 @@
   "history_requested_start": "2025-11-01",
   "history_last_requested_start": "2026-10-01",
   "history_errors": [
-    "2026-12: historical source returned no daily observations"
+    "2026-12: historical source returned no daily observations",
+    "Historical mirror did not match an overlapping official NSE observation; history was not imported."
   ]
 }
