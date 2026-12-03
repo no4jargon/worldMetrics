@@ -1373,6 +1373,12 @@
       "buy": 18495.01,
       "sell": 17206.61,
       "net": 1288.4
+    },
+    {
+      "date": "2026-12-03",
+      "buy": 12994.81,
+      "sell": 14090.89,
+      "net": -1096.08
     }
   ],
   "source_name": "NSE",
@@ -1380,12 +1386,12 @@
   "scope": "Combined NSE, BSE and MSEI equity cash market",
   "unit": "₹ crore",
   "is_provisional": true,
-  "last_checked_at": "2026-12-02T13:02:08.841922+00:00",
-  "last_success_at": "2026-12-02T13:02:08.841922+00:00",
+  "last_checked_at": "2026-12-03T17:09:02.852240+00:00",
+  "last_success_at": "2026-12-03T17:09:02.852240+00:00",
   "error": null,
   "status": "available",
   "coverage_start": "2025-11-03",
-  "coverage_end": "2026-12-02",
+  "coverage_end": "2026-12-03",
   "refresh_status": "success",
   "data_url": "https://www.nseindia.com/api/fiidiiTradeReact",
   "history_source_url": "https://groww.in/fii-dii-data",
@@ -1445,7 +1451,7 @@
   ],
   "history_calendar_url": "https://www.nseindia.com/api/holiday-master?type=trading",
   "history_requested_start": "2025-11-01",
-  "history_last_requested_start": "2026-10-01",
+  "history_last_requested_start": "2026-11-01",
   "history_errors": [
     "2026-12: historical source returned no daily observations",
     "Historical mirror did not match an overlapping official NSE observation; history was not imported."

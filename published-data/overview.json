@@ -848,11 +848,11 @@
       "metric_code": "two_wheeler_sales",
       "title": "Two-wheeler sales",
       "latest_period": "2026-11",
-      "latest_value": 3384948.0,
+      "latest_value": 3385977.0,
       "unit": "units",
-      "change_prev": 45.0,
+      "change_prev": 45.03,
       "change_prev_unit": "percent",
-      "change_yoy": 27.93,
+      "change_yoy": 27.96,
       "change_yoy_unit": "percent",
       "sparkline": [
         {
@@ -1057,7 +1057,7 @@
         },
         {
           "period": "2025-03",
-          "value": 1577273.0
+          "value": 1577274.0
         },
         {
           "period": "2025-04",
@@ -1081,7 +1081,7 @@
         },
         {
           "period": "2025-09",
-          "value": 1346162.0
+          "value": 1346164.0
         },
         {
           "period": "2025-10",
@@ -1089,11 +1089,11 @@
         },
         {
           "period": "2025-11",
-          "value": 2646024.0
+          "value": 2646025.0
         },
         {
           "period": "2025-12",
-          "value": 1395556.0
+          "value": 1395559.0
         },
         {
           "period": "2026-01",
@@ -1101,43 +1101,43 @@
         },
         {
           "period": "2026-02",
-          "value": 1774404.0
+          "value": 1774407.0
         },
         {
           "period": "2026-03",
-          "value": 2028499.0
+          "value": 2028500.0
         },
         {
           "period": "2026-04",
-          "value": 1991830.0
+          "value": 1991833.0
         },
         {
           "period": "2026-05",
-          "value": 1862964.0
+          "value": 1862966.0
         },
         {
           "period": "2026-06",
-          "value": 1844039.0
+          "value": 1844044.0
         },
         {
           "period": "2026-07",
-          "value": 1832196.0
+          "value": 1832204.0
         },
         {
           "period": "2026-08",
-          "value": 1729091.0
+          "value": 1729108.0
         },
         {
           "period": "2026-09",
-          "value": 1804237.0
+          "value": 1804266.0
         },
         {
           "period": "2026-10",
-          "value": 2334414.0
+          "value": 2334623.0
         },
         {
           "period": "2026-11",
-          "value": 3384948.0
+          "value": 3385977.0
         }
       ],
       "source": "VAHAN registration proxy",
@@ -1153,11 +1153,11 @@
       "metric_code": "four_wheeler_sales",
       "title": "Four-wheeler sales",
       "latest_period": "2026-11",
-      "latest_value": 518105.0,
+      "latest_value": 519230.0,
       "unit": "units",
-      "change_prev": -7.93,
+      "change_prev": -7.76,
       "change_prev_unit": "percent",
-      "change_yoy": -1.18,
+      "change_yoy": -0.97,
       "change_yoy_unit": "percent",
       "sparkline": [
         {
@@ -1354,15 +1354,15 @@
         },
         {
           "period": "2025-01",
-          "value": 558899.0
+          "value": 558898.0
         },
         {
           "period": "2025-02",
-          "value": 366485.0
+          "value": 366483.0
         },
         {
           "period": "2025-03",
-          "value": 419376.0
+          "value": 419374.0
         },
         {
           "period": "2025-04",
@@ -1370,7 +1370,7 @@
         },
         {
           "period": "2025-05",
-          "value": 372717.0
+          "value": 372720.0
         },
         {
           "period": "2025-06",
@@ -1378,11 +1378,11 @@
         },
         {
           "period": "2025-07",
-          "value": 406738.0
+          "value": 406737.0
         },
         {
           "period": "2025-08",
-          "value": 402019.0
+          "value": 402021.0
         },
         {
           "period": "2025-09",
@@ -1390,23 +1390,23 @@
         },
         {
           "period": "2025-10",
-          "value": 627932.0
+          "value": 627931.0
         },
         {
           "period": "2025-11",
-          "value": 524306.0
+          "value": 524309.0
         },
         {
           "period": "2025-12",
-          "value": 492223.0
+          "value": 492226.0
         },
         {
           "period": "2026-01",
-          "value": 630412.0
+          "value": 630410.0
         },
         {
           "period": "2026-02",
-          "value": 473801.0
+          "value": 473802.0
         },
         {
           "period": "2026-03",
@@ -1414,35 +1414,35 @@
         },
         {
           "period": "2026-04",
-          "value": 472438.0
+          "value": 472440.0
         },
         {
           "period": "2026-05",
-          "value": 467444.0
+          "value": 467447.0
         },
         {
           "period": "2026-06",
-          "value": 489673.0
+          "value": 489675.0
         },
         {
           "period": "2026-07",
-          "value": 508445.0
+          "value": 508449.0
         },
         {
           "period": "2026-08",
-          "value": 467150.0
+          "value": 467161.0
         },
         {
           "period": "2026-09",
-          "value": 482190.0
+          "value": 482203.0
         },
         {
           "period": "2026-10",
-          "value": 562734.0
+          "value": 562898.0
         },
         {
           "period": "2026-11",
-          "value": 518105.0
+          "value": 519230.0
         }
       ],
       "source": "VAHAN registration proxy",
