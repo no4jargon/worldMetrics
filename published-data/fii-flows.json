@@ -1369,6 +1369,12 @@
       "net": 6305.37
     },
     {
+      "date": "2026-12-01",
+      "buy": 18270.23,
+      "sell": 17666.17,
+      "net": 604.06
+    },
+    {
       "date": "2026-12-02",
       "buy": 18495.01,
       "sell": 17206.61,
@@ -1379,6 +1385,12 @@
       "buy": 12994.81,
       "sell": 14090.89,
       "net": -1096.08
+    },
+    {
+      "date": "2026-12-04",
+      "buy": 12452.48,
+      "sell": 12908.79,
+      "net": -456.31
     }
   ],
   "source_name": "NSE",
@@ -1386,16 +1398,16 @@
   "scope": "Combined NSE, BSE and MSEI equity cash market",
   "unit": "₹ crore",
   "is_provisional": true,
-  "last_checked_at": "2026-12-03T17:09:02.852240+00:00",
-  "last_success_at": "2026-12-03T17:09:02.852240+00:00",
+  "last_checked_at": "2026-12-04T22:26:35.419790+00:00",
+  "last_success_at": "2026-12-04T22:26:35.419790+00:00",
   "error": null,
   "status": "available",
   "coverage_start": "2025-11-03",
-  "coverage_end": "2026-12-03",
+  "coverage_end": "2026-12-04",
   "refresh_status": "success",
   "data_url": "https://www.nseindia.com/api/fiidiiTradeReact",
   "history_source_url": "https://groww.in/fii-dii-data",
-  "history_note": "Historical daily exchange cash-market figures are mirrored by Groww; overlapping observations were checked against NSE. Latest values come directly from NSE. Some historical months have missing or unverified sessions and are marked partial. Latest historical backfill was unavailable or unverified; previously cached history is retained.",
+  "history_note": "Historical daily exchange cash-market figures are mirrored by Groww; overlapping observations were checked against NSE. Latest values come directly from NSE. Some historical months have missing or unverified sessions and are marked partial.",
   "history_source_name": "Groww",
   "history_verified": true,
   "history_complete_months": [
@@ -1405,7 +1417,8 @@
     "2026-07",
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
   ],
   "history_start_month": "2026-03",
   "history_incomplete_months": [
@@ -1414,7 +1427,6 @@
     "2026-01",
     "2026-02",
     "2026-04",
-    "2026-11",
     "2026-12"
   ],
   "history_missing_months": [
@@ -1423,7 +1435,6 @@
     "2026-01",
     "2026-02",
     "2026-04",
-    "2026-11",
     "2026-12"
   ],
   "history_missing_dates": [
@@ -1453,7 +1464,6 @@
   "history_requested_start": "2025-11-01",
   "history_last_requested_start": "2026-11-01",
   "history_errors": [
-    "2026-12: historical source returned no daily observations",
-    "Historical mirror did not match an overlapping official NSE observation; history was not imported."
+    "2026-12: historical source returned no daily observations"
   ]
 }
