@@ -1391,6 +1391,12 @@
       "buy": 12452.48,
       "sell": 12908.79,
       "net": -456.31
+    },
+    {
+      "date": "2026-12-07",
+      "buy": 12305.21,
+      "sell": 11621.57,
+      "net": 683.64
     }
   ],
   "source_name": "NSE",
@@ -1398,12 +1404,12 @@
   "scope": "Combined NSE, BSE and MSEI equity cash market",
   "unit": "₹ crore",
   "is_provisional": true,
-  "last_checked_at": "2026-12-06T22:19:50.624416+00:00",
-  "last_success_at": "2026-12-06T22:19:50.624416+00:00",
+  "last_checked_at": "2026-12-08T04:11:47.464362+00:00",
+  "last_success_at": "2026-12-08T04:11:47.464362+00:00",
   "error": null,
   "status": "available",
   "coverage_start": "2025-11-03",
-  "coverage_end": "2026-12-04",
+  "coverage_end": "2026-12-07",
   "refresh_status": "success",
   "data_url": "https://www.nseindia.com/api/fiidiiTradeReact",
   "history_source_url": "https://groww.in/fii-dii-data",
