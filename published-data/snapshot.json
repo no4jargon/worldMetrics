@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T01:15:37.436179+00:00",
-  "last_attempt_at": "2026-12-09T01:15:37.436179+00:00",
-  "last_success_at": "2026-12-09T01:15:37.436179+00:00",
+  "generated_at": "2026-12-10T05:37:44.918119+00:00",
+  "last_attempt_at": "2026-12-10T05:37:44.918119+00:00",
+  "last_success_at": "2026-12-10T05:37:44.918119+00:00",
   "overview": {
     "cards": [
       {
@@ -853,11 +853,11 @@
         "metric_code": "two_wheeler_sales",
         "title": "Two-wheeler sales",
         "latest_period": "2026-11",
-        "latest_value": 3389801.0,
+        "latest_value": 3392131.0,
         "unit": "units",
-        "change_prev": 45.16,
+        "change_prev": 45.24,
         "change_prev_unit": "percent",
-        "change_yoy": 28.11,
+        "change_yoy": 28.2,
         "change_yoy_unit": "percent",
         "sparkline": [
           {
@@ -1054,15 +1054,15 @@
           },
           {
             "period": "2025-01",
-            "value": 1593125.0
+            "value": 1593129.0
           },
           {
             "period": "2025-02",
-            "value": 1413324.0
+            "value": 1413325.0
           },
           {
             "period": "2025-03",
-            "value": 1577273.0
+            "value": 1577274.0
           },
           {
             "period": "2025-04",
@@ -1070,11 +1070,11 @@
           },
           {
             "period": "2025-05",
-            "value": 1717174.0
+            "value": 1717175.0
           },
           {
             "period": "2025-06",
-            "value": 1509244.0
+            "value": 1509245.0
           },
           {
             "period": "2025-07",
@@ -1082,11 +1082,11 @@
           },
           {
             "period": "2025-08",
-            "value": 1433224.0
+            "value": 1433225.0
           },
           {
             "period": "2025-09",
-            "value": 1346164.0
+            "value": 1346165.0
           },
           {
             "period": "2025-10",
@@ -1094,7 +1094,7 @@
           },
           {
             "period": "2025-11",
-            "value": 2646029.0
+            "value": 2646032.0
           },
           {
             "period": "2025-12",
@@ -1102,47 +1102,47 @@
           },
           {
             "period": "2026-01",
-            "value": 1925356.0
+            "value": 1925357.0
           },
           {
             "period": "2026-02",
-            "value": 1774409.0
+            "value": 1774410.0
           },
           {
             "period": "2026-03",
-            "value": 2028503.0
+            "value": 2028508.0
           },
           {
             "period": "2026-04",
-            "value": 1991837.0
+            "value": 1991846.0
           },
           {
             "period": "2026-05",
-            "value": 1862974.0
+            "value": 1862981.0
           },
           {
             "period": "2026-06",
-            "value": 1844056.0
+            "value": 1844065.0
           },
           {
             "period": "2026-07",
-            "value": 1832219.0
+            "value": 1832228.0
           },
           {
             "period": "2026-08",
-            "value": 1729152.0
+            "value": 1729171.0
           },
           {
             "period": "2026-09",
-            "value": 1804381.0
+            "value": 1804440.0
           },
           {
             "period": "2026-10",
-            "value": 2335218.0
+            "value": 2335514.0
           },
           {
             "period": "2026-11",
-            "value": 3389801.0
+            "value": 3392131.0
           }
         ],
         "source": "VAHAN registration proxy",
@@ -1158,11 +1158,11 @@
         "metric_code": "four_wheeler_sales",
         "title": "Four-wheeler sales",
         "latest_period": "2026-11",
-        "latest_value": 523041.0,
+        "latest_value": 526276.0,
         "unit": "units",
-        "change_prev": -7.18,
+        "change_prev": -6.64,
         "change_prev_unit": "percent",
-        "change_yoy": -0.24,
+        "change_yoy": 0.37,
         "change_yoy_unit": "percent",
         "sparkline": [
           {
@@ -1359,31 +1359,31 @@
           },
           {
             "period": "2025-01",
-            "value": 558904.0
+            "value": 558915.0
           },
           {
             "period": "2025-02",
-            "value": 366483.0
+            "value": 366486.0
           },
           {
             "period": "2025-03",
-            "value": 419378.0
+            "value": 419379.0
           },
           {
             "period": "2025-04",
-            "value": 411402.0
+            "value": 411405.0
           },
           {
             "period": "2025-05",
-            "value": 372721.0
+            "value": 372725.0
           },
           {
             "period": "2025-06",
-            "value": 371871.0
+            "value": 371872.0
           },
           {
             "period": "2025-07",
-            "value": 406740.0
+            "value": 406741.0
           },
           {
             "period": "2025-08",
@@ -1391,63 +1391,63 @@
           },
           {
             "period": "2025-09",
-            "value": 366513.0
+            "value": 366514.0
           },
           {
             "period": "2025-10",
-            "value": 627941.0
+            "value": 627940.0
           },
           {
             "period": "2025-11",
-            "value": 524311.0
+            "value": 524316.0
           },
           {
             "period": "2025-12",
-            "value": 492225.0
+            "value": 492233.0
           },
           {
             "period": "2026-01",
-            "value": 630413.0
+            "value": 630415.0
           },
           {
             "period": "2026-02",
-            "value": 473806.0
+            "value": 473813.0
           },
           {
             "period": "2026-03",
-            "value": 518280.0
+            "value": 518283.0
           },
           {
             "period": "2026-04",
-            "value": 472441.0
+            "value": 472443.0
           },
           {
             "period": "2026-05",
-            "value": 467450.0
+            "value": 467453.0
           },
           {
             "period": "2026-06",
-            "value": 489684.0
+            "value": 489685.0
           },
           {
             "period": "2026-07",
-            "value": 508456.0
+            "value": 508455.0
           },
           {
             "period": "2026-08",
-            "value": 467193.0
+            "value": 467220.0
           },
           {
             "period": "2026-09",
-            "value": 482300.0
+            "value": 482354.0
           },
           {
             "period": "2026-10",
-            "value": 563470.0
+            "value": 563712.0
           },
           {
             "period": "2026-11",
-            "value": 523041.0
+            "value": 526276.0
           }
         ],
         "source": "VAHAN registration proxy",
@@ -5455,15 +5455,15 @@
           },
           {
             "period": "2025-01",
-            "value": 1593125.0
+            "value": 1593129.0
           },
           {
             "period": "2025-02",
-            "value": 1413324.0
+            "value": 1413325.0
           },
           {
             "period": "2025-03",
-            "value": 1577273.0
+            "value": 1577274.0
           },
           {
             "period": "2025-04",
@@ -5471,11 +5471,11 @@
           },
           {
             "period": "2025-05",
-            "value": 1717174.0
+            "value": 1717175.0
           },
           {
             "period": "2025-06",
-            "value": 1509244.0
+            "value": 1509245.0
           },
           {
             "period": "2025-07",
@@ -5483,11 +5483,11 @@
           },
           {
             "period": "2025-08",
-            "value": 1433224.0
+            "value": 1433225.0
           },
           {
             "period": "2025-09",
-            "value": 1346164.0
+            "value": 1346165.0
           },
           {
             "period": "2025-10",
@@ -5495,7 +5495,7 @@
           },
           {
             "period": "2025-11",
-            "value": 2646029.0
+            "value": 2646032.0
           },
           {
             "period": "2025-12",
@@ -5503,47 +5503,47 @@
           },
           {
             "period": "2026-01",
-            "value": 1925356.0
+            "value": 1925357.0
           },
           {
             "period": "2026-02",
-            "value": 1774409.0
+            "value": 1774410.0
           },
           {
             "period": "2026-03",
-            "value": 2028503.0
+            "value": 2028508.0
           },
           {
             "period": "2026-04",
-            "value": 1991837.0
+            "value": 1991846.0
           },
           {
             "period": "2026-05",
-            "value": 1862974.0
+            "value": 1862981.0
           },
           {
             "period": "2026-06",
-            "value": 1844056.0
+            "value": 1844065.0
           },
           {
             "period": "2026-07",
-            "value": 1832219.0
+            "value": 1832228.0
           },
           {
             "period": "2026-08",
-            "value": 1729152.0
+            "value": 1729171.0
           },
           {
             "period": "2026-09",
-            "value": 1804381.0
+            "value": 1804440.0
           },
           {
             "period": "2026-10",
-            "value": 2335218.0
+            "value": 2335514.0
           },
           {
             "period": "2026-11",
-            "value": 3389801.0
+            "value": 3392131.0
           }
         ],
         "source": "VAHAN registration proxy",
@@ -5786,11 +5786,11 @@
           },
           {
             "period": "2026-10",
-            "value": -27.94
+            "value": -27.93
           },
           {
             "period": "2026-11",
-            "value": 28.11
+            "value": 28.2
           }
         ],
         "source": "VAHAN registration proxy",
@@ -6081,11 +6081,11 @@
           },
           {
             "period": "2026-10",
-            "value": 164.0
+            "value": 164.02
           },
           {
             "period": "2026-11",
-            "value": 238.06
+            "value": 238.23
           }
         ],
         "source": "VAHAN registration proxy",
@@ -6364,7 +6364,7 @@
           },
           {
             "period": "2026-08",
-            "value": -5.63
+            "value": -5.62
           },
           {
             "period": "2026-09",
@@ -6372,11 +6372,11 @@
           },
           {
             "period": "2026-10",
-            "value": 29.42
+            "value": 29.43
           },
           {
             "period": "2026-11",
-            "value": 45.16
+            "value": 45.24
           }
         ],
         "source": "VAHAN registration proxy",
@@ -6575,95 +6575,95 @@
           },
           {
             "period": "2025-01",
-            "value": 1855758.33
+            "value": 1855759.67
           },
           {
             "period": "2025-02",
-            "value": 1421835.0
+            "value": 1421836.67
           },
           {
             "period": "2025-03",
-            "value": 1527907.33
+            "value": 1527909.33
           },
           {
             "period": "2025-04",
-            "value": 1580874.67
+            "value": 1580875.33
           },
           {
             "period": "2025-05",
-            "value": 1682158.0
+            "value": 1682158.67
           },
           {
             "period": "2025-06",
-            "value": 1659481.67
+            "value": 1659482.33
           },
           {
             "period": "2025-07",
-            "value": 1548398.33
+            "value": 1548399.0
           },
           {
             "period": "2025-08",
-            "value": 1453748.33
+            "value": 1453749.0
           },
           {
             "period": "2025-09",
-            "value": 1399388.33
+            "value": 1399389.0
           },
           {
             "period": "2025-10",
-            "value": 2006689.0
+            "value": 2006689.67
           },
           {
             "period": "2025-11",
-            "value": 2410957.33
+            "value": 2410958.67
           },
           {
             "period": "2025-12",
-            "value": 2427423.0
+            "value": 2427424.0
           },
           {
             "period": "2026-01",
-            "value": 1988982.0
+            "value": 1988983.33
           },
           {
             "period": "2026-02",
-            "value": 1698442.0
+            "value": 1698442.67
           },
           {
             "period": "2026-03",
-            "value": 1909422.67
+            "value": 1909425.0
           },
           {
             "period": "2026-04",
-            "value": 1931583.0
+            "value": 1931588.0
           },
           {
             "period": "2026-05",
-            "value": 1961104.67
+            "value": 1961111.67
           },
           {
             "period": "2026-06",
-            "value": 1899622.33
+            "value": 1899630.67
           },
           {
             "period": "2026-07",
-            "value": 1846416.33
+            "value": 1846424.67
           },
           {
             "period": "2026-08",
-            "value": 1801809.0
+            "value": 1801821.33
           },
           {
             "period": "2026-09",
-            "value": 1788584.0
+            "value": 1788613.0
           },
           {
             "period": "2026-10",
-            "value": 1956250.33
+            "value": 1956375.0
           },
           {
             "period": "2026-11",
-            "value": 2509800.0
+            "value": 2510695.0
           }
         ],
         "source": "VAHAN registration proxy",
@@ -6872,31 +6872,31 @@
           },
           {
             "period": "2025-01",
-            "value": 558904.0
+            "value": 558915.0
           },
           {
             "period": "2025-02",
-            "value": 366483.0
+            "value": 366486.0
           },
           {
             "period": "2025-03",
-            "value": 419378.0
+            "value": 419379.0
           },
           {
             "period": "2025-04",
-            "value": 411402.0
+            "value": 411405.0
           },
           {
             "period": "2025-05",
-            "value": 372721.0
+            "value": 372725.0
           },
           {
             "period": "2025-06",
-            "value": 371871.0
+            "value": 371872.0
           },
           {
             "period": "2025-07",
-            "value": 406740.0
+            "value": 406741.0
           },
           {
             "period": "2025-08",
@@ -6904,63 +6904,63 @@
           },
           {
             "period": "2025-09",
-            "value": 366513.0
+            "value": 366514.0
           },
           {
             "period": "2025-10",
-            "value": 627941.0
+            "value": 627940.0
           },
           {
             "period": "2025-11",
-            "value": 524311.0
+            "value": 524316.0
           },
           {
             "period": "2025-12",
-            "value": 492225.0
+            "value": 492233.0
           },
           {
             "period": "2026-01",
-            "value": 630413.0
+            "value": 630415.0
           },
           {
             "period": "2026-02",
-            "value": 473806.0
+            "value": 473813.0
           },
           {
             "period": "2026-03",
-            "value": 518280.0
+            "value": 518283.0
           },
           {
             "period": "2026-04",
-            "value": 472441.0
+            "value": 472443.0
           },
           {
             "period": "2026-05",
-            "value": 467450.0
+            "value": 467453.0
           },
           {
             "period": "2026-06",
-            "value": 489684.0
+            "value": 489685.0
           },
           {
             "period": "2026-07",
-            "value": 508456.0
+            "value": 508455.0
           },
           {
             "period": "2026-08",
-            "value": 467193.0
+            "value": 467220.0
           },
           {
             "period": "2026-09",
-            "value": 482300.0
+            "value": 482354.0
           },
           {
             "period": "2026-10",
-            "value": 563470.0
+            "value": 563712.0
           },
           {
             "period": "2026-11",
-            "value": 523041.0
+            "value": 526276.0
           }
         ],
         "source": "VAHAN registration proxy",
@@ -7171,7 +7171,7 @@
           },
           {
             "period": "2026-02",
-            "value": 29.28
+            "value": 29.29
           },
           {
             "period": "2026-03",
@@ -7183,7 +7183,7 @@
           },
           {
             "period": "2026-05",
-            "value": 25.42
+            "value": 25.41
           },
           {
             "period": "2026-06",
@@ -7195,19 +7195,19 @@
           },
           {
             "period": "2026-08",
-            "value": 16.21
+            "value": 16.22
           },
           {
             "period": "2026-09",
-            "value": 31.59
+            "value": 31.61
           },
           {
             "period": "2026-10",
-            "value": -10.27
+            "value": -10.23
           },
           {
             "period": "2026-11",
-            "value": -0.24
+            "value": 0.37
           }
         ],
         "source": "VAHAN registration proxy",
@@ -7426,7 +7426,7 @@
           },
           {
             "period": "2025-04",
-            "value": 100.45
+            "value": 100.46
           },
           {
             "period": "2025-05",
@@ -7454,7 +7454,7 @@
           },
           {
             "period": "2025-11",
-            "value": 128.02
+            "value": 128.03
           },
           {
             "period": "2025-12",
@@ -7494,15 +7494,15 @@
           },
           {
             "period": "2026-09",
-            "value": 117.77
+            "value": 117.78
           },
           {
             "period": "2026-10",
-            "value": 137.59
+            "value": 137.65
           },
           {
             "period": "2026-11",
-            "value": 127.71
+            "value": 128.5
           }
         ],
         "source": "VAHAN registration proxy",
@@ -7781,19 +7781,19 @@
           },
           {
             "period": "2026-08",
-            "value": -8.12
+            "value": -8.11
           },
           {
             "period": "2026-09",
-            "value": 3.23
+            "value": 3.24
           },
           {
             "period": "2026-10",
-            "value": 16.83
+            "value": 16.87
           },
           {
             "period": "2026-11",
-            "value": -7.18
+            "value": -6.64
           }
         ],
         "source": "VAHAN registration proxy",
@@ -7992,39 +7992,39 @@
           },
           {
             "period": "2025-01",
-            "value": 453449.33
+            "value": 453453.0
           },
           {
             "period": "2025-02",
-            "value": 439459.67
+            "value": 439464.33
           },
           {
             "period": "2025-03",
-            "value": 448255.0
+            "value": 448260.0
           },
           {
             "period": "2025-04",
-            "value": 399087.67
+            "value": 399090.0
           },
           {
             "period": "2025-05",
-            "value": 401167.0
+            "value": 401169.67
           },
           {
             "period": "2025-06",
-            "value": 385331.33
+            "value": 385334.0
           },
           {
             "period": "2025-07",
-            "value": 383777.33
+            "value": 383779.33
           },
           {
             "period": "2025-08",
-            "value": 393544.33
+            "value": 393545.0
           },
           {
             "period": "2025-09",
-            "value": 391758.33
+            "value": 391759.0
           },
           {
             "period": "2025-10",
@@ -8032,55 +8032,55 @@
           },
           {
             "period": "2025-11",
-            "value": 506255.0
+            "value": 506256.67
           },
           {
             "period": "2025-12",
-            "value": 548159.0
+            "value": 548163.0
           },
           {
             "period": "2026-01",
-            "value": 548983.0
+            "value": 548988.0
           },
           {
             "period": "2026-02",
-            "value": 532148.0
+            "value": 532153.67
           },
           {
             "period": "2026-03",
-            "value": 540833.0
+            "value": 540837.0
           },
           {
             "period": "2026-04",
-            "value": 488175.67
+            "value": 488179.67
           },
           {
             "period": "2026-05",
-            "value": 486057.0
+            "value": 486059.67
           },
           {
             "period": "2026-06",
-            "value": 476525.0
+            "value": 476527.0
           },
           {
             "period": "2026-07",
-            "value": 488530.0
+            "value": 488531.0
           },
           {
             "period": "2026-08",
-            "value": 488444.33
+            "value": 488453.33
           },
           {
             "period": "2026-09",
-            "value": 485983.0
+            "value": 486009.67
           },
           {
             "period": "2026-10",
-            "value": 504321.0
+            "value": 504428.67
           },
           {
             "period": "2026-11",
-            "value": 522937.0
+            "value": 524114.0
           }
         ],
         "source": "VAHAN registration proxy",
@@ -9754,6 +9754,12 @@
         "buy": 18907.62,
         "sell": 29138.01,
         "net": -10230.39
+      },
+      {
+        "date": "2026-12-09",
+        "buy": 21051.96,
+        "sell": 17639.73,
+        "net": 3412.23
       }
     ],
     "source_name": "NSE",
@@ -9761,12 +9767,12 @@
     "scope": "Combined NSE, BSE and MSEI equity cash market",
     "unit": "₹ crore",
     "is_provisional": true,
-    "last_checked_at": "2026-12-09T01:15:37.436179+00:00",
-    "last_success_at": "2026-12-09T01:15:37.436179+00:00",
+    "last_checked_at": "2026-12-10T05:37:44.918119+00:00",
+    "last_success_at": "2026-12-10T05:37:44.918119+00:00",
     "error": null,
     "status": "available",
     "coverage_start": "2025-11-03",
-    "coverage_end": "2026-12-08",
+    "coverage_end": "2026-12-09",
     "refresh_status": "success",
     "data_url": "https://www.nseindia.com/api/fiidiiTradeReact",
     "history_source_url": "https://groww.in/fii-dii-data",
@@ -9833,8 +9839,8 @@
   "sources": {
     "npp_monthly_generation": {
       "status": "success",
-      "last_checked_at": "2026-12-09T01:15:37.436179+00:00",
-      "last_success_at": "2026-12-09T01:15:37.436179+00:00",
+      "last_checked_at": "2026-12-10T05:37:44.918119+00:00",
+      "last_success_at": "2026-12-10T05:37:44.918119+00:00",
       "last_successful_period": "2026-10",
       "error": null
     },
@@ -9847,37 +9853,37 @@
     },
     "oea_core_industries": {
       "status": "success",
-      "last_checked_at": "2026-12-09T01:15:37.436179+00:00",
-      "last_success_at": "2026-12-09T01:15:37.436179+00:00",
+      "last_checked_at": "2026-12-10T05:37:44.918119+00:00",
+      "last_success_at": "2026-12-10T05:37:44.918119+00:00",
       "last_successful_period": "2026-10",
       "error": null
     },
     "jll_residential_sales": {
       "status": "success",
-      "last_checked_at": "2026-12-09T01:15:37.436179+00:00",
-      "last_success_at": "2026-12-09T01:15:37.436179+00:00",
+      "last_checked_at": "2026-12-10T05:37:44.918119+00:00",
+      "last_success_at": "2026-12-10T05:37:44.918119+00:00",
       "last_successful_period": "2026-Q3",
       "error": null
     },
     "vahan_vehicle_registrations": {
       "status": "success",
-      "last_checked_at": "2026-12-09T01:15:37.436179+00:00",
-      "last_success_at": "2026-12-09T01:15:37.436179+00:00",
+      "last_checked_at": "2026-12-10T05:37:44.918119+00:00",
+      "last_success_at": "2026-12-10T05:37:44.918119+00:00",
       "last_successful_period": "2026-11",
       "error": null
     },
     "mospi_cpi": {
       "status": "success",
-      "last_checked_at": "2026-12-09T01:15:37.436179+00:00",
-      "last_success_at": "2026-12-09T01:15:37.436179+00:00",
+      "last_checked_at": "2026-12-10T05:37:44.918119+00:00",
+      "last_success_at": "2026-12-10T05:37:44.918119+00:00",
       "last_successful_period": "2026-10",
       "error": null
     },
     "nse_fii_flows": {
       "status": "success",
-      "last_checked_at": "2026-12-09T01:15:37.436179+00:00",
-      "last_success_at": "2026-12-09T01:15:37.436179+00:00",
-      "last_successful_period": "2026-12-08",
+      "last_checked_at": "2026-12-10T05:37:44.918119+00:00",
+      "last_success_at": "2026-12-10T05:37:44.918119+00:00",
+      "last_successful_period": "2026-12-09",
       "error": null
     }
   },
