@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:34:21.815096+00:00",
-  "last_attempt_at": "2026-12-12T07:34:21.815096+00:00",
-  "last_success_at": "2026-12-12T07:34:21.815096+00:00",
+  "generated_at": "2026-12-13T05:54:20.482900+00:00",
+  "last_attempt_at": "2026-12-13T05:54:20.482900+00:00",
+  "last_success_at": "2026-12-13T05:54:20.482900+00:00",
   "overview": {
     "cards": [
       {
@@ -9779,8 +9779,8 @@
     "scope": "Combined NSE, BSE and MSEI equity cash market",
     "unit": "₹ crore",
     "is_provisional": true,
-    "last_checked_at": "2026-12-12T07:34:21.815096+00:00",
-    "last_success_at": "2026-12-12T07:34:21.815096+00:00",
+    "last_checked_at": "2026-12-13T05:54:20.482900+00:00",
+    "last_success_at": "2026-12-13T05:54:20.482900+00:00",
     "error": null,
     "status": "available",
     "coverage_start": "2025-11-03",
@@ -9851,8 +9851,8 @@
   "sources": {
     "npp_monthly_generation": {
       "status": "success",
-      "last_checked_at": "2026-12-12T07:34:21.815096+00:00",
-      "last_success_at": "2026-12-12T07:34:21.815096+00:00",
+      "last_checked_at": "2026-12-13T05:54:20.482900+00:00",
+      "last_success_at": "2026-12-13T05:54:20.482900+00:00",
       "last_successful_period": "2026-10",
       "error": null
     },
@@ -9865,36 +9865,36 @@
     },
     "oea_core_industries": {
       "status": "success",
-      "last_checked_at": "2026-12-12T07:34:21.815096+00:00",
-      "last_success_at": "2026-12-12T07:34:21.815096+00:00",
+      "last_checked_at": "2026-12-13T05:54:20.482900+00:00",
+      "last_success_at": "2026-12-13T05:54:20.482900+00:00",
       "last_successful_period": "2026-10",
       "error": null
     },
     "jll_residential_sales": {
       "status": "success",
-      "last_checked_at": "2026-12-12T07:34:21.815096+00:00",
-      "last_success_at": "2026-12-12T07:34:21.815096+00:00",
+      "last_checked_at": "2026-12-13T05:54:20.482900+00:00",
+      "last_success_at": "2026-12-13T05:54:20.482900+00:00",
       "last_successful_period": "2026-Q3",
       "error": null
     },
     "vahan_vehicle_registrations": {
       "status": "success",
-      "last_checked_at": "2026-12-12T07:34:21.815096+00:00",
-      "last_success_at": "2026-12-12T07:34:21.815096+00:00",
+      "last_checked_at": "2026-12-13T05:54:20.482900+00:00",
+      "last_success_at": "2026-12-13T05:54:20.482900+00:00",
       "last_successful_period": "2026-11",
       "error": null
     },
     "mospi_cpi": {
       "status": "success",
-      "last_checked_at": "2026-12-12T07:34:21.815096+00:00",
-      "last_success_at": "2026-12-12T07:34:21.815096+00:00",
+      "last_checked_at": "2026-12-13T05:54:20.482900+00:00",
+      "last_success_at": "2026-12-13T05:54:20.482900+00:00",
       "last_successful_period": "2026-10",
       "error": null
     },
     "nse_fii_flows": {
       "status": "success",
-      "last_checked_at": "2026-12-12T07:34:21.815096+00:00",
-      "last_success_at": "2026-12-12T07:34:21.815096+00:00",
+      "last_checked_at": "2026-12-13T05:54:20.482900+00:00",
+      "last_success_at": "2026-12-13T05:54:20.482900+00:00",
       "last_successful_period": "2026-12-11",
       "error": null
     }
