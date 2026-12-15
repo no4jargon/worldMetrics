@@ -52,8 +52,8 @@
   {
     "dataset_code": "mospi_cpi",
     "status": "success",
-    "last_successful_period": "2026-10",
-    "last_release_date": "2026-11-12",
+    "last_successful_period": "2026-11",
+    "last_release_date": "2026-12-14",
     "cadence": "monthly",
     "next_expected_window": "based on release_lag_days metadata",
     "observations_emitted": 4,

@@ -3966,7 +3966,7 @@
         },
         {
           "period": "2025-04",
-          "value": 1752027.0
+          "value": 1752028.0
         },
         {
           "period": "2025-05",
@@ -3998,7 +3998,7 @@
         },
         {
           "period": "2025-12",
-          "value": 1395562.0
+          "value": 1395563.0
         },
         {
           "period": "2026-01",
@@ -4018,7 +4018,7 @@
         },
         {
           "period": "2026-05",
-          "value": 1862989.0
+          "value": 1862991.0
         },
         {
           "period": "2026-06",
@@ -4026,23 +4026,23 @@
         },
         {
           "period": "2026-07",
-          "value": 1832243.0
+          "value": 1832245.0
         },
         {
           "period": "2026-08",
-          "value": 1729196.0
+          "value": 1729201.0
         },
         {
           "period": "2026-09",
-          "value": 1804495.0
+          "value": 1804504.0
         },
         {
           "period": "2026-10",
-          "value": 2335872.0
+          "value": 2335930.0
         },
         {
           "period": "2026-11",
-          "value": 3393985.0
+          "value": 3394336.0
         }
       ],
       "source": "VAHAN registration proxy",
@@ -4289,7 +4289,7 @@
         },
         {
           "period": "2026-11",
-          "value": 28.27
+          "value": 28.28
         }
       ],
       "source": "VAHAN registration proxy",
@@ -4584,7 +4584,7 @@
         },
         {
           "period": "2026-11",
-          "value": 238.36
+          "value": 238.38
         }
       ],
       "source": "VAHAN registration proxy",
@@ -4875,7 +4875,7 @@
         },
         {
           "period": "2026-11",
-          "value": 45.3
+          "value": 45.31
         }
       ],
       "source": "VAHAN registration proxy",
@@ -5086,15 +5086,15 @@
         },
         {
           "period": "2025-04",
-          "value": 1580876.33
+          "value": 1580876.67
         },
         {
           "period": "2025-05",
-          "value": 1682159.0
+          "value": 1682159.33
         },
         {
           "period": "2025-06",
-          "value": 1659483.33
+          "value": 1659483.67
         },
         {
           "period": "2025-07",
@@ -5118,15 +5118,15 @@
         },
         {
           "period": "2025-12",
-          "value": 2427425.33
+          "value": 2427425.67
         },
         {
           "period": "2026-01",
-          "value": 1988985.67
+          "value": 1988986.0
         },
         {
           "period": "2026-02",
-          "value": 1698444.67
+          "value": 1698445.0
         },
         {
           "period": "2026-03",
@@ -5138,31 +5138,31 @@
         },
         {
           "period": "2026-05",
-          "value": 1961117.33
+          "value": 1961118.0
         },
         {
           "period": "2026-06",
-          "value": 1899637.33
+          "value": 1899638.0
         },
         {
           "period": "2026-07",
-          "value": 1846435.0
+          "value": 1846436.33
         },
         {
           "period": "2026-08",
-          "value": 1801837.33
+          "value": 1801839.67
         },
         {
           "period": "2026-09",
-          "value": 1788644.67
+          "value": 1788650.0
         },
         {
           "period": "2026-10",
-          "value": 1956521.0
+          "value": 1956545.0
         },
         {
           "period": "2026-11",
-          "value": 2511450.67
+          "value": 2511590.0
         }
       ],
       "source": "VAHAN registration proxy",
@@ -5371,15 +5371,15 @@
         },
         {
           "period": "2025-01",
-          "value": 558917.0
+          "value": 558922.0
         },
         {
           "period": "2025-02",
-          "value": 366485.0
+          "value": 366484.0
         },
         {
           "period": "2025-03",
-          "value": 419380.0
+          "value": 419381.0
         },
         {
           "period": "2025-04",
@@ -5387,11 +5387,11 @@
         },
         {
           "period": "2025-05",
-          "value": 372727.0
+          "value": 372728.0
         },
         {
           "period": "2025-06",
-          "value": 371874.0
+          "value": 371876.0
         },
         {
           "period": "2025-07",
@@ -5411,15 +5411,15 @@
         },
         {
           "period": "2025-11",
-          "value": 524321.0
+          "value": 524322.0
         },
         {
           "period": "2025-12",
-          "value": 492238.0
+          "value": 492239.0
         },
         {
           "period": "2026-01",
-          "value": 630424.0
+          "value": 630425.0
         },
         {
           "period": "2026-02",
@@ -5427,11 +5427,11 @@
         },
         {
           "period": "2026-03",
-          "value": 518282.0
+          "value": 518281.0
         },
         {
           "period": "2026-04",
-          "value": 472438.0
+          "value": 472439.0
         },
         {
           "period": "2026-05",
@@ -5439,7 +5439,7 @@
         },
         {
           "period": "2026-06",
-          "value": 489678.0
+          "value": 489680.0
         },
         {
           "period": "2026-07",
@@ -5447,19 +5447,19 @@
         },
         {
           "period": "2026-08",
-          "value": 467234.0
+          "value": 467240.0
         },
         {
           "period": "2026-09",
-          "value": 482396.0
+          "value": 482402.0
         },
         {
           "period": "2026-10",
-          "value": 563966.0
+          "value": 564029.0
         },
         {
           "period": "2026-11",
-          "value": 527591.0
+          "value": 527824.0
         }
       ],
       "source": "VAHAN registration proxy",
@@ -5702,11 +5702,11 @@
         },
         {
           "period": "2026-10",
-          "value": -10.19
+          "value": -10.18
         },
         {
           "period": "2026-11",
-          "value": 0.62
+          "value": 0.67
         }
       ],
       "source": "VAHAN registration proxy",
@@ -5913,7 +5913,7 @@
         },
         {
           "period": "2025-01",
-          "value": 136.47
+          "value": 136.48
         },
         {
           "period": "2025-02",
@@ -5997,11 +5997,11 @@
         },
         {
           "period": "2026-10",
-          "value": 137.71
+          "value": 137.72
         },
         {
           "period": "2026-11",
-          "value": 128.83
+          "value": 128.88
         }
       ],
       "source": "VAHAN registration proxy",
@@ -6288,11 +6288,11 @@
         },
         {
           "period": "2026-10",
-          "value": 16.91
+          "value": 16.92
         },
         {
           "period": "2026-11",
-          "value": -6.45
+          "value": -6.42
         }
       ],
       "source": "VAHAN registration proxy",
@@ -6491,15 +6491,15 @@
         },
         {
           "period": "2025-01",
-          "value": 453453.67
+          "value": 453455.33
         },
         {
           "period": "2025-02",
-          "value": 439464.67
+          "value": 439466.0
         },
         {
           "period": "2025-03",
-          "value": 448260.67
+          "value": 448262.33
         },
         {
           "period": "2025-04",
@@ -6507,19 +6507,19 @@
         },
         {
           "period": "2025-05",
-          "value": 401170.67
+          "value": 401171.33
         },
         {
           "period": "2025-06",
-          "value": 385335.33
+          "value": 385336.33
         },
         {
           "period": "2025-07",
-          "value": 383780.67
+          "value": 383781.67
         },
         {
           "period": "2025-08",
-          "value": 393546.0
+          "value": 393546.67
         },
         {
           "period": "2025-09",
@@ -6531,19 +6531,19 @@
         },
         {
           "period": "2025-11",
-          "value": 506259.0
+          "value": 506259.33
         },
         {
           "period": "2025-12",
-          "value": 548167.0
+          "value": 548167.67
         },
         {
           "period": "2026-01",
-          "value": 548994.33
+          "value": 548995.33
         },
         {
           "period": "2026-02",
-          "value": 532160.0
+          "value": 532160.67
         },
         {
           "period": "2026-03",
@@ -6559,27 +6559,27 @@
         },
         {
           "period": "2026-06",
-          "value": 476524.67
+          "value": 476525.67
         },
         {
           "period": "2026-07",
-          "value": 488533.67
+          "value": 488534.33
         },
         {
           "period": "2026-08",
-          "value": 488459.0
+          "value": 488461.67
         },
         {
           "period": "2026-09",
-          "value": 486031.67
+          "value": 486035.67
         },
         {
           "period": "2026-10",
-          "value": 504532.0
+          "value": 504557.0
         },
         {
           "period": "2026-11",
-          "value": 524651.0
+          "value": 524751.67
         }
       ],
       "source": "VAHAN registration proxy",
@@ -6609,13 +6609,17 @@
         {
           "period": "2026-10",
           "value": 6.09
+        },
+        {
+          "period": "2026-11",
+          "value": 6.17
         }
       ],
       "source": "MoSPI",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794478693814_7c90e80f-9e64-4aa4-b44a-1dc727b0fed9_Press_Release_of_CPI_for_October_2026_.pdf"
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
     },
     "indexed_100": {
       "metric_code": "cpi_headline",
@@ -6636,13 +6640,17 @@
         {
           "period": "2026-10",
           "value": 136.85
+        },
+        {
+          "period": "2026-11",
+          "value": 138.65
         }
       ],
       "source": "MoSPI",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794478693814_7c90e80f-9e64-4aa4-b44a-1dc727b0fed9_Press_Release_of_CPI_for_October_2026_.pdf"
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
     },
     "change_prev_pct": {
       "metric_code": "cpi_headline",
@@ -6659,13 +6667,17 @@
         {
           "period": "2026-10",
           "value": 9.93
+        },
+        {
+          "period": "2026-11",
+          "value": 1.31
         }
       ],
       "source": "MoSPI",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794478693814_7c90e80f-9e64-4aa4-b44a-1dc727b0fed9_Press_Release_of_CPI_for_October_2026_.pdf"
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
     },
     "rolling_3p_avg": {
       "metric_code": "cpi_headline",
@@ -6678,13 +6690,17 @@
         {
           "period": "2026-10",
           "value": 5.48
+        },
+        {
+          "period": "2026-11",
+          "value": 5.93
         }
       ],
       "source": "MoSPI",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794478693814_7c90e80f-9e64-4aa4-b44a-1dc727b0fed9_Press_Release_of_CPI_for_October_2026_.pdf"
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
     }
   },
   "cpi_index": {
@@ -6706,14 +6722,18 @@
         },
         {
           "period": "2026-10",
-          "value": 110.05
+          "value": 110.06
+        },
+        {
+          "period": "2026-11",
+          "value": 110.43
         }
       ],
       "source": "MoSPI",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794478693814_7c90e80f-9e64-4aa4-b44a-1dc727b0fed9_Press_Release_of_CPI_for_October_2026_.pdf"
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
     },
     "indexed_100": {
       "metric_code": "cpi_index",
@@ -6734,13 +6754,17 @@
         {
           "period": "2026-10",
           "value": 101.95
+        },
+        {
+          "period": "2026-11",
+          "value": 102.3
         }
       ],
       "source": "MoSPI",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794478693814_7c90e80f-9e64-4aa4-b44a-1dc727b0fed9_Press_Release_of_CPI_for_October_2026_.pdf"
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
     },
     "change_prev_pct": {
       "metric_code": "cpi_index",
@@ -6756,14 +6780,18 @@
         },
         {
           "period": "2026-10",
-          "value": 0.51
+          "value": 0.52
+        },
+        {
+          "period": "2026-11",
+          "value": 0.34
         }
       ],
       "source": "MoSPI",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794478693814_7c90e80f-9e64-4aa4-b44a-1dc727b0fed9_Press_Release_of_CPI_for_October_2026_.pdf"
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
     },
     "rolling_3p_avg": {
       "metric_code": "cpi_index",
@@ -6776,13 +6804,17 @@
         {
           "period": "2026-10",
           "value": 109.43
+        },
+        {
+          "period": "2026-11",
+          "value": 109.99
         }
       ],
       "source": "MoSPI",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794478693814_7c90e80f-9e64-4aa4-b44a-1dc727b0fed9_Press_Release_of_CPI_for_October_2026_.pdf"
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
     }
   }
 }

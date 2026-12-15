@@ -848,11 +848,11 @@
       "metric_code": "two_wheeler_sales",
       "title": "Two-wheeler sales",
       "latest_period": "2026-11",
-      "latest_value": 3393985.0,
+      "latest_value": 3394336.0,
       "unit": "units",
-      "change_prev": 45.3,
+      "change_prev": 45.31,
       "change_prev_unit": "percent",
-      "change_yoy": 28.27,
+      "change_yoy": 28.28,
       "change_yoy_unit": "percent",
       "sparkline": [
         {
@@ -1061,7 +1061,7 @@
         },
         {
           "period": "2025-04",
-          "value": 1752027.0
+          "value": 1752028.0
         },
         {
           "period": "2025-05",
@@ -1093,7 +1093,7 @@
         },
         {
           "period": "2025-12",
-          "value": 1395562.0
+          "value": 1395563.0
         },
         {
           "period": "2026-01",
@@ -1113,7 +1113,7 @@
         },
         {
           "period": "2026-05",
-          "value": 1862989.0
+          "value": 1862991.0
         },
         {
           "period": "2026-06",
@@ -1121,23 +1121,23 @@
         },
         {
           "period": "2026-07",
-          "value": 1832243.0
+          "value": 1832245.0
         },
         {
           "period": "2026-08",
-          "value": 1729196.0
+          "value": 1729201.0
         },
         {
           "period": "2026-09",
-          "value": 1804495.0
+          "value": 1804504.0
         },
         {
           "period": "2026-10",
-          "value": 2335872.0
+          "value": 2335930.0
         },
         {
           "period": "2026-11",
-          "value": 3393985.0
+          "value": 3394336.0
         }
       ],
       "source": "VAHAN registration proxy",
@@ -1153,11 +1153,11 @@
       "metric_code": "four_wheeler_sales",
       "title": "Four-wheeler sales",
       "latest_period": "2026-11",
-      "latest_value": 527591.0,
+      "latest_value": 527824.0,
       "unit": "units",
-      "change_prev": -6.45,
+      "change_prev": -6.42,
       "change_prev_unit": "percent",
-      "change_yoy": 0.62,
+      "change_yoy": 0.67,
       "change_yoy_unit": "percent",
       "sparkline": [
         {
@@ -1354,15 +1354,15 @@
         },
         {
           "period": "2025-01",
-          "value": 558917.0
+          "value": 558922.0
         },
         {
           "period": "2025-02",
-          "value": 366485.0
+          "value": 366484.0
         },
         {
           "period": "2025-03",
-          "value": 419380.0
+          "value": 419381.0
         },
         {
           "period": "2025-04",
@@ -1370,11 +1370,11 @@
         },
         {
           "period": "2025-05",
-          "value": 372727.0
+          "value": 372728.0
         },
         {
           "period": "2025-06",
-          "value": 371874.0
+          "value": 371876.0
         },
         {
           "period": "2025-07",
@@ -1394,15 +1394,15 @@
         },
         {
           "period": "2025-11",
-          "value": 524321.0
+          "value": 524322.0
         },
         {
           "period": "2025-12",
-          "value": 492238.0
+          "value": 492239.0
         },
         {
           "period": "2026-01",
-          "value": 630424.0
+          "value": 630425.0
         },
         {
           "period": "2026-02",
@@ -1410,11 +1410,11 @@
         },
         {
           "period": "2026-03",
-          "value": 518282.0
+          "value": 518281.0
         },
         {
           "period": "2026-04",
-          "value": 472438.0
+          "value": 472439.0
         },
         {
           "period": "2026-05",
@@ -1422,7 +1422,7 @@
         },
         {
           "period": "2026-06",
-          "value": 489678.0
+          "value": 489680.0
         },
         {
           "period": "2026-07",
@@ -1430,19 +1430,19 @@
         },
         {
           "period": "2026-08",
-          "value": 467234.0
+          "value": 467240.0
         },
         {
           "period": "2026-09",
-          "value": 482396.0
+          "value": 482402.0
         },
         {
           "period": "2026-10",
-          "value": 563966.0
+          "value": 564029.0
         },
         {
           "period": "2026-11",
-          "value": 527591.0
+          "value": 527824.0
         }
       ],
       "source": "VAHAN registration proxy",
@@ -1457,10 +1457,10 @@
     {
       "metric_code": "cpi_headline",
       "title": "CPI inflation",
-      "latest_period": "2026-10",
-      "latest_value": 6.09,
+      "latest_period": "2026-11",
+      "latest_value": 6.17,
       "unit": "percent",
-      "change_prev": 9.93,
+      "change_prev": 1.31,
       "change_prev_unit": "percent",
       "change_yoy": null,
       "change_yoy_unit": "percent",
@@ -1480,16 +1480,20 @@
         {
           "period": "2026-10",
           "value": 6.09
+        },
+        {
+          "period": "2026-11",
+          "value": 6.17
         }
       ],
       "source": "MoSPI",
-      "release_date": "2026-11-12",
-      "latest_retrieved_for": "2026-10-31",
+      "release_date": "2026-12-14",
+      "latest_retrieved_for": "2026-11-30",
       "segment": null,
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794478693814_7c90e80f-9e64-4aa4-b44a-1dc727b0fed9_Press_Release_of_CPI_for_October_2026_.pdf"
+      "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
     }
   ],
   "summary": "Power is accelerating, cement is accelerating, housing remains firm, two-wheelers improved, four-wheelers softened, inflation ticked up."
