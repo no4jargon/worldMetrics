@@ -1491,7 +1491,7 @@
       "latest_retrieved_for": "2026-11-30",
       "segment": null,
       "status": "available",
-      "status_note": null,
+      "status_note": "Latest source check failed; retained the last known figures.",
       "retrieval_skill": null,
       "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
     }
