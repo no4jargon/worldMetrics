@@ -2,11 +2,11 @@
   {
     "dataset_code": "npp_monthly_generation",
     "status": "success",
-    "last_successful_period": "2026-10",
-    "last_release_date": "2026-11-20",
+    "last_successful_period": "2026-11",
+    "last_release_date": "2026-12-18",
     "cadence": "monthly",
     "next_expected_window": "based on release_lag_days metadata",
-    "observations_emitted": 2,
+    "observations_emitted": 4,
     "error_message": null
   },
   {

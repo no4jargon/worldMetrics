@@ -3,12 +3,12 @@
     {
       "metric_code": "power_output_total",
       "title": "Power output",
-      "latest_period": "2026-10",
-      "latest_value": 144413.41,
+      "latest_period": "2026-11",
+      "latest_value": 122740.42,
       "unit": "GWh",
-      "change_prev": 0.59,
+      "change_prev": -15.01,
       "change_prev_unit": "percent",
-      "change_yoy": 20.5,
+      "change_yoy": 9.71,
       "change_yoy_unit": "percent",
       "sparkline": [
         {
@@ -266,26 +266,30 @@
         {
           "period": "2026-10",
           "value": 144413.41
+        },
+        {
+          "period": "2026-11",
+          "value": 122740.42
         }
       ],
       "source": "NPP",
-      "release_date": "2026-11-20",
-      "latest_retrieved_for": "2026-10-31",
+      "release_date": "2026-12-18",
+      "latest_retrieved_for": "2026-11-30",
       "segment": null,
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/OCT//18_col_act-1_2026-OCT.xls"
+      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/NOV//18_col_act-1_2026-NOV.xls"
     },
     {
       "metric_code": "power_utilization_plf",
       "title": "Power utilization",
-      "latest_period": "2026-10",
-      "latest_value": 57.641708438919736,
+      "latest_period": "2026-11",
+      "latest_value": 59.233700799430764,
       "unit": "percent",
-      "change_prev": -6.72,
+      "change_prev": 2.76,
       "change_prev_unit": "percent",
-      "change_yoy": -13.04,
+      "change_yoy": -5.73,
       "change_yoy_unit": "percent",
       "sparkline": [
         {
@@ -543,16 +547,20 @@
         {
           "period": "2026-10",
           "value": 57.64
+        },
+        {
+          "period": "2026-11",
+          "value": 59.23
         }
       ],
       "source": "NPP",
-      "release_date": "2026-11-20",
-      "latest_retrieved_for": "2026-10-31",
+      "release_date": "2026-12-18",
+      "latest_retrieved_for": "2026-11-30",
       "segment": null,
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/OCT//18_col_act-1_2026-OCT.xls"
+      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/NOV//18_col_act-1_2026-NOV.xls"
     },
     {
       "metric_code": "cement_output",
@@ -848,11 +856,11 @@
       "metric_code": "two_wheeler_sales",
       "title": "Two-wheeler sales",
       "latest_period": "2026-11",
-      "latest_value": 3395314.0,
+      "latest_value": 3395716.0,
       "unit": "units",
-      "change_prev": 45.33,
+      "change_prev": 45.35,
       "change_prev_unit": "percent",
-      "change_yoy": 28.32,
+      "change_yoy": 28.33,
       "change_yoy_unit": "percent",
       "sparkline": [
         {
@@ -1053,7 +1061,7 @@
         },
         {
           "period": "2025-02",
-          "value": 1413329.0
+          "value": 1413330.0
         },
         {
           "period": "2025-03",
@@ -1065,11 +1073,11 @@
         },
         {
           "period": "2025-05",
-          "value": 1717178.0
+          "value": 1717179.0
         },
         {
           "period": "2025-06",
-          "value": 1509246.0
+          "value": 1509245.0
         },
         {
           "period": "2025-07",
@@ -1085,27 +1093,27 @@
         },
         {
           "period": "2025-10",
-          "value": 3240678.0
+          "value": 3240680.0
         },
         {
           "period": "2025-11",
-          "value": 2646035.0
+          "value": 2646037.0
         },
         {
           "period": "2025-12",
-          "value": 1395564.0
+          "value": 1395566.0
         },
         {
           "period": "2026-01",
-          "value": 1925362.0
+          "value": 1925363.0
         },
         {
           "period": "2026-02",
-          "value": 1774415.0
+          "value": 1774417.0
         },
         {
           "period": "2026-03",
-          "value": 2028515.0
+          "value": 2028516.0
         },
         {
           "period": "2026-04",
@@ -1113,31 +1121,31 @@
         },
         {
           "period": "2026-05",
-          "value": 1862996.0
+          "value": 1863002.0
         },
         {
           "period": "2026-06",
-          "value": 1844080.0
+          "value": 1844083.0
         },
         {
           "period": "2026-07",
-          "value": 1832249.0
+          "value": 1832254.0
         },
         {
           "period": "2026-08",
-          "value": 1729221.0
+          "value": 1729231.0
         },
         {
           "period": "2026-09",
-          "value": 1804541.0
+          "value": 1804556.0
         },
         {
           "period": "2026-10",
-          "value": 2336205.0
+          "value": 2336305.0
         },
         {
           "period": "2026-11",
-          "value": 3395314.0
+          "value": 3395716.0
         }
       ],
       "source": "VAHAN registration proxy",
@@ -1153,11 +1161,11 @@
       "metric_code": "four_wheeler_sales",
       "title": "Four-wheeler sales",
       "latest_period": "2026-11",
-      "latest_value": 528510.0,
+      "latest_value": 528800.0,
       "unit": "units",
-      "change_prev": -6.33,
+      "change_prev": -6.29,
       "change_prev_unit": "percent",
-      "change_yoy": 0.8,
+      "change_yoy": 0.85,
       "change_yoy_unit": "percent",
       "sparkline": [
         {
@@ -1354,11 +1362,11 @@
         },
         {
           "period": "2025-01",
-          "value": 558924.0
+          "value": 558932.0
         },
         {
           "period": "2025-02",
-          "value": 366486.0
+          "value": 366487.0
         },
         {
           "period": "2025-03",
@@ -1366,11 +1374,11 @@
         },
         {
           "period": "2025-04",
-          "value": 411405.0
+          "value": 411403.0
         },
         {
           "period": "2025-05",
-          "value": 372727.0
+          "value": 372728.0
         },
         {
           "period": "2025-06",
@@ -1378,7 +1386,7 @@
         },
         {
           "period": "2025-07",
-          "value": 406738.0
+          "value": 406742.0
         },
         {
           "period": "2025-08",
@@ -1386,63 +1394,63 @@
         },
         {
           "period": "2025-09",
-          "value": 366517.0
+          "value": 366516.0
         },
         {
           "period": "2025-10",
-          "value": 627947.0
+          "value": 627945.0
         },
         {
           "period": "2025-11",
-          "value": 524322.0
+          "value": 524324.0
         },
         {
           "period": "2025-12",
-          "value": 492244.0
+          "value": 492245.0
         },
         {
           "period": "2026-01",
-          "value": 630428.0
+          "value": 630427.0
         },
         {
           "period": "2026-02",
-          "value": 473818.0
+          "value": 473820.0
         },
         {
           "period": "2026-03",
-          "value": 518282.0
+          "value": 518284.0
         },
         {
           "period": "2026-04",
-          "value": 472443.0
+          "value": 472447.0
         },
         {
           "period": "2026-05",
-          "value": 467460.0
+          "value": 467461.0
         },
         {
           "period": "2026-06",
-          "value": 489679.0
+          "value": 489681.0
         },
         {
           "period": "2026-07",
-          "value": 508472.0
+          "value": 508474.0
         },
         {
           "period": "2026-08",
-          "value": 467252.0
+          "value": 467254.0
         },
         {
           "period": "2026-09",
-          "value": 482437.0
+          "value": 482457.0
         },
         {
           "period": "2026-10",
-          "value": 564205.0
+          "value": 564305.0
         },
         {
           "period": "2026-11",
-          "value": 528510.0
+          "value": 528800.0
         }
       ],
       "source": "VAHAN registration proxy",
@@ -1496,5 +1504,5 @@
       "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
     }
   ],
-  "summary": "Power is accelerating, cement is accelerating, housing remains firm, two-wheelers improved, four-wheelers softened, inflation ticked up."
+  "summary": "Power softened, cement is accelerating, housing remains firm, two-wheelers improved, four-wheelers softened, inflation ticked up."
 }

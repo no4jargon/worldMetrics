@@ -259,13 +259,17 @@
         {
           "period": "2026-10",
           "value": 144413.41
+        },
+        {
+          "period": "2026-11",
+          "value": 122740.42
         }
       ],
       "source": "NPP",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/OCT//18_col_act-1_2026-OCT.xls"
+      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/NOV//18_col_act-1_2026-NOV.xls"
     },
     "yoy": {
       "metric_code": "power_output_total",
@@ -478,13 +482,17 @@
         {
           "period": "2026-10",
           "value": 20.5
+        },
+        {
+          "period": "2026-11",
+          "value": 9.71
         }
       ],
       "source": "NPP",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/OCT//18_col_act-1_2026-OCT.xls"
+      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/NOV//18_col_act-1_2026-NOV.xls"
     },
     "indexed_100": {
       "metric_code": "power_output_total",
@@ -745,13 +753,17 @@
         {
           "period": "2026-10",
           "value": 124.51
+        },
+        {
+          "period": "2026-11",
+          "value": 105.83
         }
       ],
       "source": "NPP",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/OCT//18_col_act-1_2026-OCT.xls"
+      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/NOV//18_col_act-1_2026-NOV.xls"
     },
     "change_prev_pct": {
       "metric_code": "power_output_total",
@@ -1008,13 +1020,17 @@
         {
           "period": "2026-10",
           "value": 0.59
+        },
+        {
+          "period": "2026-11",
+          "value": -15.01
         }
       ],
       "source": "NPP",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/OCT//18_col_act-1_2026-OCT.xls"
+      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/NOV//18_col_act-1_2026-NOV.xls"
     },
     "rolling_3p_avg": {
       "metric_code": "power_output_total",
@@ -1267,13 +1283,17 @@
         {
           "period": "2026-10",
           "value": 144045.83
+        },
+        {
+          "period": "2026-11",
+          "value": 136905.39
         }
       ],
       "source": "NPP",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/OCT//18_col_act-1_2026-OCT.xls"
+      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/NOV//18_col_act-1_2026-NOV.xls"
     }
   },
   "power_consumed_total": {
@@ -1548,13 +1568,17 @@
         {
           "period": "2026-10",
           "value": 57.641708438919736
+        },
+        {
+          "period": "2026-11",
+          "value": 59.233700799430764
         }
       ],
       "source": "NPP",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/OCT//18_col_act-1_2026-OCT.xls"
+      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/NOV//18_col_act-1_2026-NOV.xls"
     },
     "yoy": {
       "metric_code": "power_utilization_plf",
@@ -1767,13 +1791,17 @@
         {
           "period": "2026-10",
           "value": -13.04
+        },
+        {
+          "period": "2026-11",
+          "value": -5.73
         }
       ],
       "source": "NPP",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/OCT//18_col_act-1_2026-OCT.xls"
+      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/NOV//18_col_act-1_2026-NOV.xls"
     },
     "indexed_100": {
       "metric_code": "power_utilization_plf",
@@ -2034,13 +2062,17 @@
         {
           "period": "2026-10",
           "value": 119.29
+        },
+        {
+          "period": "2026-11",
+          "value": 122.58
         }
       ],
       "source": "NPP",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/OCT//18_col_act-1_2026-OCT.xls"
+      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/NOV//18_col_act-1_2026-NOV.xls"
     },
     "change_prev_pct": {
       "metric_code": "power_utilization_plf",
@@ -2297,13 +2329,17 @@
         {
           "period": "2026-10",
           "value": -6.72
+        },
+        {
+          "period": "2026-11",
+          "value": 2.76
         }
       ],
       "source": "NPP",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/OCT//18_col_act-1_2026-OCT.xls"
+      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/NOV//18_col_act-1_2026-NOV.xls"
     },
     "rolling_3p_avg": {
       "metric_code": "power_utilization_plf",
@@ -2556,13 +2592,17 @@
         {
           "period": "2026-10",
           "value": 60.37
+        },
+        {
+          "period": "2026-11",
+          "value": 59.56
         }
       ],
       "source": "NPP",
       "status": "available",
       "status_note": null,
       "retrieval_skill": null,
-      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/OCT//18_col_act-1_2026-OCT.xls"
+      "source_url": "https://npp.gov.in/public-reports/cea/monthly/generation/18_col_act/2026/NOV//18_col_act-1_2026-NOV.xls"
     }
   },
   "cement_output": {
@@ -3958,7 +3998,7 @@
         },
         {
           "period": "2025-02",
-          "value": 1413329.0
+          "value": 1413330.0
         },
         {
           "period": "2025-03",
@@ -3970,11 +4010,11 @@
         },
         {
           "period": "2025-05",
-          "value": 1717178.0
+          "value": 1717179.0
         },
         {
           "period": "2025-06",
-          "value": 1509246.0
+          "value": 1509245.0
         },
         {
           "period": "2025-07",
@@ -3990,27 +4030,27 @@
         },
         {
           "period": "2025-10",
-          "value": 3240678.0
+          "value": 3240680.0
         },
         {
           "period": "2025-11",
-          "value": 2646035.0
+          "value": 2646037.0
         },
         {
           "period": "2025-12",
-          "value": 1395564.0
+          "value": 1395566.0
         },
         {
           "period": "2026-01",
-          "value": 1925362.0
+          "value": 1925363.0
         },
         {
           "period": "2026-02",
-          "value": 1774415.0
+          "value": 1774417.0
         },
         {
           "period": "2026-03",
-          "value": 2028515.0
+          "value": 2028516.0
         },
         {
           "period": "2026-04",
@@ -4018,31 +4058,31 @@
         },
         {
           "period": "2026-05",
-          "value": 1862996.0
+          "value": 1863002.0
         },
         {
           "period": "2026-06",
-          "value": 1844080.0
+          "value": 1844083.0
         },
         {
           "period": "2026-07",
-          "value": 1832249.0
+          "value": 1832254.0
         },
         {
           "period": "2026-08",
-          "value": 1729221.0
+          "value": 1729231.0
         },
         {
           "period": "2026-09",
-          "value": 1804541.0
+          "value": 1804556.0
         },
         {
           "period": "2026-10",
-          "value": 2336205.0
+          "value": 2336305.0
         },
         {
           "period": "2026-11",
-          "value": 3395314.0
+          "value": 3395716.0
         }
       ],
       "source": "VAHAN registration proxy",
@@ -4289,7 +4329,7 @@
         },
         {
           "period": "2026-11",
-          "value": 28.32
+          "value": 28.33
         }
       ],
       "source": "VAHAN registration proxy",
@@ -4580,11 +4620,11 @@
         },
         {
           "period": "2026-10",
-          "value": 164.07
+          "value": 164.08
         },
         {
           "period": "2026-11",
-          "value": 238.45
+          "value": 238.48
         }
       ],
       "source": "VAHAN registration proxy",
@@ -4871,11 +4911,11 @@
         },
         {
           "period": "2026-10",
-          "value": 29.46
+          "value": 29.47
         },
         {
           "period": "2026-11",
-          "value": 45.33
+          "value": 45.35
         }
       ],
       "source": "VAHAN registration proxy",
@@ -5078,19 +5118,19 @@
         },
         {
           "period": "2025-02",
-          "value": 1421837.67
+          "value": 1421838.0
         },
         {
           "period": "2025-03",
-          "value": 1527909.67
+          "value": 1527910.0
         },
         {
           "period": "2025-04",
-          "value": 1580876.33
+          "value": 1580876.67
         },
         {
           "period": "2025-05",
-          "value": 1682159.33
+          "value": 1682159.67
         },
         {
           "period": "2025-06",
@@ -5102,7 +5142,7 @@
         },
         {
           "period": "2025-08",
-          "value": 1453750.0
+          "value": 1453749.67
         },
         {
           "period": "2025-09",
@@ -5110,59 +5150,59 @@
         },
         {
           "period": "2025-10",
-          "value": 2006692.0
+          "value": 2006692.67
         },
         {
           "period": "2025-11",
-          "value": 2410961.33
+          "value": 2410962.67
         },
         {
           "period": "2025-12",
-          "value": 2427425.67
+          "value": 2427427.67
         },
         {
           "period": "2026-01",
-          "value": 1988987.0
+          "value": 1988988.67
         },
         {
           "period": "2026-02",
-          "value": 1698447.0
+          "value": 1698448.67
         },
         {
           "period": "2026-03",
-          "value": 1909430.67
+          "value": 1909432.0
         },
         {
           "period": "2026-04",
-          "value": 1931595.33
+          "value": 1931596.33
         },
         {
           "period": "2026-05",
-          "value": 1961122.33
+          "value": 1961124.67
         },
         {
           "period": "2026-06",
-          "value": 1899644.0
+          "value": 1899647.0
         },
         {
           "period": "2026-07",
-          "value": 1846441.67
+          "value": 1846446.33
         },
         {
           "period": "2026-08",
-          "value": 1801850.0
+          "value": 1801856.0
         },
         {
           "period": "2026-09",
-          "value": 1788670.33
+          "value": 1788680.33
         },
         {
           "period": "2026-10",
-          "value": 1956655.67
+          "value": 1956697.33
         },
         {
           "period": "2026-11",
-          "value": 2512020.0
+          "value": 2512192.33
         }
       ],
       "source": "VAHAN registration proxy",
@@ -5371,11 +5411,11 @@
         },
         {
           "period": "2025-01",
-          "value": 558924.0
+          "value": 558932.0
         },
         {
           "period": "2025-02",
-          "value": 366486.0
+          "value": 366487.0
         },
         {
           "period": "2025-03",
@@ -5383,11 +5423,11 @@
         },
         {
           "period": "2025-04",
-          "value": 411405.0
+          "value": 411403.0
         },
         {
           "period": "2025-05",
-          "value": 372727.0
+          "value": 372728.0
         },
         {
           "period": "2025-06",
@@ -5395,7 +5435,7 @@
         },
         {
           "period": "2025-07",
-          "value": 406738.0
+          "value": 406742.0
         },
         {
           "period": "2025-08",
@@ -5403,63 +5443,63 @@
         },
         {
           "period": "2025-09",
-          "value": 366517.0
+          "value": 366516.0
         },
         {
           "period": "2025-10",
-          "value": 627947.0
+          "value": 627945.0
         },
         {
           "period": "2025-11",
-          "value": 524322.0
+          "value": 524324.0
         },
         {
           "period": "2025-12",
-          "value": 492244.0
+          "value": 492245.0
         },
         {
           "period": "2026-01",
-          "value": 630428.0
+          "value": 630427.0
         },
         {
           "period": "2026-02",
-          "value": 473818.0
+          "value": 473820.0
         },
         {
           "period": "2026-03",
-          "value": 518282.0
+          "value": 518284.0
         },
         {
           "period": "2026-04",
-          "value": 472443.0
+          "value": 472447.0
         },
         {
           "period": "2026-05",
-          "value": 467460.0
+          "value": 467461.0
         },
         {
           "period": "2026-06",
-          "value": 489679.0
+          "value": 489681.0
         },
         {
           "period": "2026-07",
-          "value": 508472.0
+          "value": 508474.0
         },
         {
           "period": "2026-08",
-          "value": 467252.0
+          "value": 467254.0
         },
         {
           "period": "2026-09",
-          "value": 482437.0
+          "value": 482457.0
         },
         {
           "period": "2026-10",
-          "value": 564205.0
+          "value": 564305.0
         },
         {
           "period": "2026-11",
-          "value": 528510.0
+          "value": 528800.0
         }
       ],
       "source": "VAHAN registration proxy",
@@ -5702,11 +5742,11 @@
         },
         {
           "period": "2026-10",
-          "value": -10.15
+          "value": -10.13
         },
         {
           "period": "2026-11",
-          "value": 0.8
+          "value": 0.85
         }
       ],
       "source": "VAHAN registration proxy",
@@ -5925,7 +5965,7 @@
         },
         {
           "period": "2025-04",
-          "value": 100.46
+          "value": 100.45
         },
         {
           "period": "2025-05",
@@ -5997,11 +6037,11 @@
         },
         {
           "period": "2026-10",
-          "value": 137.77
+          "value": 137.79
         },
         {
           "period": "2026-11",
-          "value": 129.05
+          "value": 129.12
         }
       ],
       "source": "VAHAN registration proxy",
@@ -6228,7 +6268,7 @@
         },
         {
           "period": "2025-07",
-          "value": 9.37
+          "value": 9.38
         },
         {
           "period": "2025-08",
@@ -6268,7 +6308,7 @@
         },
         {
           "period": "2026-05",
-          "value": -1.05
+          "value": -1.06
         },
         {
           "period": "2026-06",
@@ -6288,11 +6328,11 @@
         },
         {
           "period": "2026-10",
-          "value": 16.95
+          "value": 16.96
         },
         {
           "period": "2026-11",
-          "value": -6.33
+          "value": -6.29
         }
       ],
       "source": "VAHAN registration proxy",
@@ -6491,95 +6531,95 @@
         },
         {
           "period": "2025-01",
-          "value": 453456.0
+          "value": 453458.67
         },
         {
           "period": "2025-02",
-          "value": 439467.33
+          "value": 439470.33
         },
         {
           "period": "2025-03",
-          "value": 448263.33
+          "value": 448266.33
         },
         {
           "period": "2025-04",
-          "value": 399090.33
+          "value": 399090.0
         },
         {
           "period": "2025-05",
-          "value": 401170.67
+          "value": 401170.33
         },
         {
           "period": "2025-06",
-          "value": 385336.33
+          "value": 385336.0
         },
         {
           "period": "2025-07",
-          "value": 383780.67
+          "value": 383782.33
         },
         {
           "period": "2025-08",
-          "value": 393547.0
+          "value": 393548.33
         },
         {
           "period": "2025-09",
-          "value": 391760.33
+          "value": 391761.33
         },
         {
           "period": "2025-10",
-          "value": 465496.67
+          "value": 465495.67
         },
         {
           "period": "2025-11",
-          "value": 506262.0
+          "value": 506261.67
         },
         {
           "period": "2025-12",
-          "value": 548171.0
+          "value": 548171.33
         },
         {
           "period": "2026-01",
-          "value": 548998.0
+          "value": 548998.67
         },
         {
           "period": "2026-02",
-          "value": 532163.33
+          "value": 532164.0
         },
         {
           "period": "2026-03",
-          "value": 540842.67
+          "value": 540843.67
         },
         {
           "period": "2026-04",
-          "value": 488181.0
+          "value": 488183.67
         },
         {
           "period": "2026-05",
-          "value": 486061.67
+          "value": 486064.0
         },
         {
           "period": "2026-06",
-          "value": 476527.33
+          "value": 476529.67
         },
         {
           "period": "2026-07",
-          "value": 488537.0
+          "value": 488538.67
         },
         {
           "period": "2026-08",
-          "value": 488467.67
+          "value": 488469.67
         },
         {
           "period": "2026-09",
-          "value": 486053.67
+          "value": 486061.67
         },
         {
           "period": "2026-10",
-          "value": 504631.33
+          "value": 504672.0
         },
         {
           "period": "2026-11",
-          "value": 525050.67
+          "value": 525187.33
         }
       ],
       "source": "VAHAN registration proxy",
