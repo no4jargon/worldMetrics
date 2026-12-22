@@ -1153,7 +1153,7 @@
       "latest_retrieved_for": "2026-11-30",
       "segment": "domestic",
       "status": "available",
-      "status_note": null,
+      "status_note": "Latest source check failed; retained the last known figures.",
       "retrieval_skill": "vahan-dashboard",
       "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
     },
@@ -1458,7 +1458,7 @@
       "latest_retrieved_for": "2026-11-30",
       "segment": "domestic",
       "status": "available",
-      "status_note": null,
+      "status_note": "Latest source check failed; retained the last known figures.",
       "retrieval_skill": "vahan-dashboard",
       "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
     },

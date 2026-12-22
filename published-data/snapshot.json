@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T22:28:14.799158+00:00",
-  "last_attempt_at": "2026-12-21T22:28:14.799158+00:00",
-  "last_success_at": "2026-12-21T22:28:14.799158+00:00",
+  "generated_at": "2026-12-22T20:45:13.017452+00:00",
+  "last_attempt_at": "2026-12-22T20:45:13.017452+00:00",
+  "last_success_at": "2026-12-22T20:45:13.017452+00:00",
   "overview": {
     "cards": [
       {
@@ -1158,7 +1158,7 @@
         "latest_retrieved_for": "2026-11-30",
         "segment": "domestic",
         "status": "available",
-        "status_note": null,
+        "status_note": "Latest source check failed; retained the last known figures.",
         "retrieval_skill": "vahan-dashboard",
         "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
@@ -1463,7 +1463,7 @@
         "latest_retrieved_for": "2026-11-30",
         "segment": "domestic",
         "status": "available",
-        "status_note": null,
+        "status_note": "Latest source check failed; retained the last known figures.",
         "retrieval_skill": "vahan-dashboard",
         "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
@@ -5303,7 +5303,7 @@
         "points": [],
         "source": "VAHAN registration proxy",
         "status": "missing",
-        "status_note": "Connector ran, but emitted no observation for this metric. Use /skill:vahan-dashboard for the manual VAHAN retrieval workflow.",
+        "status_note": "Connector failed: URLError: <urlopen error timed out> Use /skill:vahan-dashboard for the manual VAHAN retrieval workflow.",
         "retrieval_skill": "vahan-dashboard",
         "source_url": "https://vahan.parivahan.gov.in/vahan4dashboard/"
       }
@@ -8414,13 +8414,13 @@
     },
     {
       "dataset_code": "vahan_vehicle_registrations",
-      "status": "success",
+      "status": "failed",
       "last_successful_period": "2026-11",
       "last_release_date": null,
       "cadence": "monthly",
       "next_expected_window": "based on release_lag_days metadata",
-      "observations_emitted": 46,
-      "error_message": null
+      "observations_emitted": 0,
+      "error_message": "URLError: <urlopen error timed out>"
     },
     {
       "dataset_code": "mospi_cpi",
@@ -9892,6 +9892,12 @@
         "buy": 13769.35,
         "sell": 23199.02,
         "net": -9429.67
+      },
+      {
+        "date": "2026-12-22",
+        "buy": 11542.58,
+        "sell": 14076.89,
+        "net": -2534.31
       }
     ],
     "source_name": "NSE",
@@ -9899,12 +9905,12 @@
     "scope": "Combined NSE, BSE and MSEI equity cash market",
     "unit": "₹ crore",
     "is_provisional": true,
-    "last_checked_at": "2026-12-21T22:28:14.799158+00:00",
-    "last_success_at": "2026-12-21T22:28:14.799158+00:00",
+    "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
+    "last_success_at": "2026-12-22T20:45:13.017452+00:00",
     "error": null,
     "status": "available",
     "coverage_start": "2025-11-03",
-    "coverage_end": "2026-12-21",
+    "coverage_end": "2026-12-22",
     "refresh_status": "success",
     "data_url": "https://www.nseindia.com/api/fiidiiTradeReact",
     "history_source_url": "https://groww.in/fii-dii-data",
@@ -9971,8 +9977,8 @@
   "sources": {
     "npp_monthly_generation": {
       "status": "success",
-      "last_checked_at": "2026-12-21T22:28:14.799158+00:00",
-      "last_success_at": "2026-12-21T22:28:14.799158+00:00",
+      "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
+      "last_success_at": "2026-12-22T20:45:13.017452+00:00",
       "last_successful_period": "2026-11",
       "error": null
     },
@@ -9985,39 +9991,39 @@
     },
     "oea_core_industries": {
       "status": "success",
-      "last_checked_at": "2026-12-21T22:28:14.799158+00:00",
-      "last_success_at": "2026-12-21T22:28:14.799158+00:00",
+      "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
+      "last_success_at": "2026-12-22T20:45:13.017452+00:00",
       "last_successful_period": "2026-10",
       "error": null
     },
     "jll_residential_sales": {
       "status": "success",
-      "last_checked_at": "2026-12-21T22:28:14.799158+00:00",
-      "last_success_at": "2026-12-21T22:28:14.799158+00:00",
+      "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
+      "last_success_at": "2026-12-22T20:45:13.017452+00:00",
       "last_successful_period": "2026-Q3",
       "error": null
     },
     "vahan_vehicle_registrations": {
-      "status": "success",
-      "last_checked_at": "2026-12-21T22:28:14.799158+00:00",
+      "status": "failed",
+      "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
       "last_success_at": "2026-12-21T22:28:14.799158+00:00",
       "last_successful_period": "2026-11",
-      "error": null
+      "error": "URLError: <urlopen error timed out>"
     },
     "mospi_cpi": {
       "status": "success",
-      "last_checked_at": "2026-12-21T22:28:14.799158+00:00",
-      "last_success_at": "2026-12-21T22:28:14.799158+00:00",
+      "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
+      "last_success_at": "2026-12-22T20:45:13.017452+00:00",
       "last_successful_period": "2026-11",
       "error": null
     },
     "nse_fii_flows": {
       "status": "success",
-      "last_checked_at": "2026-12-21T22:28:14.799158+00:00",
-      "last_success_at": "2026-12-21T22:28:14.799158+00:00",
-      "last_successful_period": "2026-12-21",
+      "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
+      "last_success_at": "2026-12-22T20:45:13.017452+00:00",
+      "last_successful_period": "2026-12-22",
       "error": null
     }
   },
-  "update_status": "success"
+  "update_status": "partial"
 }
