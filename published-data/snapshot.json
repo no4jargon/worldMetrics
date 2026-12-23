@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T20:45:13.017452+00:00",
-  "last_attempt_at": "2026-12-22T20:45:13.017452+00:00",
-  "last_success_at": "2026-12-22T20:45:13.017452+00:00",
+  "generated_at": "2026-12-23T20:32:04.888788+00:00",
+  "last_attempt_at": "2026-12-23T20:32:04.888788+00:00",
+  "last_success_at": "2026-12-23T20:32:04.888788+00:00",
   "overview": {
     "cards": [
       {
@@ -9898,6 +9898,12 @@
         "buy": 11542.58,
         "sell": 14076.89,
         "net": -2534.31
+      },
+      {
+        "date": "2026-12-23",
+        "buy": 10367.89,
+        "sell": 10353.56,
+        "net": 14.33
       }
     ],
     "source_name": "NSE",
@@ -9905,12 +9911,12 @@
     "scope": "Combined NSE, BSE and MSEI equity cash market",
     "unit": "₹ crore",
     "is_provisional": true,
-    "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
-    "last_success_at": "2026-12-22T20:45:13.017452+00:00",
+    "last_checked_at": "2026-12-23T20:32:04.888788+00:00",
+    "last_success_at": "2026-12-23T20:32:04.888788+00:00",
     "error": null,
     "status": "available",
     "coverage_start": "2025-11-03",
-    "coverage_end": "2026-12-22",
+    "coverage_end": "2026-12-23",
     "refresh_status": "success",
     "data_url": "https://www.nseindia.com/api/fiidiiTradeReact",
     "history_source_url": "https://groww.in/fii-dii-data",
@@ -9977,8 +9983,8 @@
   "sources": {
     "npp_monthly_generation": {
       "status": "success",
-      "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
-      "last_success_at": "2026-12-22T20:45:13.017452+00:00",
+      "last_checked_at": "2026-12-23T20:32:04.888788+00:00",
+      "last_success_at": "2026-12-23T20:32:04.888788+00:00",
       "last_successful_period": "2026-11",
       "error": null
     },
@@ -9991,37 +9997,37 @@
     },
     "oea_core_industries": {
       "status": "success",
-      "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
-      "last_success_at": "2026-12-22T20:45:13.017452+00:00",
+      "last_checked_at": "2026-12-23T20:32:04.888788+00:00",
+      "last_success_at": "2026-12-23T20:32:04.888788+00:00",
       "last_successful_period": "2026-10",
       "error": null
     },
     "jll_residential_sales": {
       "status": "success",
-      "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
-      "last_success_at": "2026-12-22T20:45:13.017452+00:00",
+      "last_checked_at": "2026-12-23T20:32:04.888788+00:00",
+      "last_success_at": "2026-12-23T20:32:04.888788+00:00",
       "last_successful_period": "2026-Q3",
       "error": null
     },
     "vahan_vehicle_registrations": {
       "status": "failed",
-      "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
+      "last_checked_at": "2026-12-23T20:32:04.888788+00:00",
       "last_success_at": "2026-12-21T22:28:14.799158+00:00",
       "last_successful_period": "2026-11",
       "error": "URLError: <urlopen error timed out>"
     },
     "mospi_cpi": {
       "status": "success",
-      "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
-      "last_success_at": "2026-12-22T20:45:13.017452+00:00",
+      "last_checked_at": "2026-12-23T20:32:04.888788+00:00",
+      "last_success_at": "2026-12-23T20:32:04.888788+00:00",
       "last_successful_period": "2026-11",
       "error": null
     },
     "nse_fii_flows": {
       "status": "success",
-      "last_checked_at": "2026-12-22T20:45:13.017452+00:00",
-      "last_success_at": "2026-12-22T20:45:13.017452+00:00",
-      "last_successful_period": "2026-12-22",
+      "last_checked_at": "2026-12-23T20:32:04.888788+00:00",
+      "last_success_at": "2026-12-23T20:32:04.888788+00:00",
+      "last_successful_period": "2026-12-23",
       "error": null
     }
   },
