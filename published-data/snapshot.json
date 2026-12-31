@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T23:37:16.570642+00:00",
-  "last_attempt_at": "2026-12-30T23:37:16.570642+00:00",
-  "last_success_at": "2026-12-30T23:37:16.570642+00:00",
+  "generated_at": "2026-12-31T21:17:12.868877+00:00",
+  "last_attempt_at": "2026-12-31T21:17:12.868877+00:00",
+  "last_success_at": "2026-12-31T21:17:12.868877+00:00",
   "overview": {
     "cards": [
       {
@@ -1158,7 +1158,7 @@
         "latest_retrieved_for": "2026-11-30",
         "segment": "domestic",
         "status": "available",
-        "status_note": null,
+        "status_note": "Latest source check failed; retained the last known figures.",
         "retrieval_skill": "vahan-dashboard",
         "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
@@ -1463,7 +1463,7 @@
         "latest_retrieved_for": "2026-11-30",
         "segment": "domestic",
         "status": "available",
-        "status_note": null,
+        "status_note": "Latest source check failed; retained the last known figures.",
         "retrieval_skill": "vahan-dashboard",
         "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
@@ -5303,7 +5303,7 @@
         "points": [],
         "source": "VAHAN registration proxy",
         "status": "missing",
-        "status_note": "Connector ran, but emitted no observation for this metric. Use /skill:vahan-dashboard for the manual VAHAN retrieval workflow.",
+        "status_note": "Connector failed: ValueError: VAHAN public response omitted requested years: [2027] Use /skill:vahan-dashboard for the manual VAHAN retrieval workflow.",
         "retrieval_skill": "vahan-dashboard",
         "source_url": "https://vahan.parivahan.gov.in/vahan4dashboard/"
       }
@@ -8379,7 +8379,7 @@
       "last_release_date": "2026-12-18",
       "cadence": "monthly",
       "next_expected_window": "based on release_lag_days metadata",
-      "observations_emitted": 4,
+      "observations_emitted": 2,
       "error_message": null
     },
     {
@@ -8399,7 +8399,7 @@
       "last_release_date": "2026-11-27",
       "cadence": "monthly",
       "next_expected_window": "based on release_lag_days metadata",
-      "observations_emitted": 3,
+      "observations_emitted": 2,
       "error_message": null
     },
     {
@@ -8414,13 +8414,13 @@
     },
     {
       "dataset_code": "vahan_vehicle_registrations",
-      "status": "success",
+      "status": "failed",
       "last_successful_period": "2026-11",
       "last_release_date": null,
       "cadence": "monthly",
       "next_expected_window": "based on release_lag_days metadata",
-      "observations_emitted": 46,
-      "error_message": null
+      "observations_emitted": 0,
+      "error_message": "ValueError: VAHAN public response omitted requested years: [2027]"
     },
     {
       "dataset_code": "mospi_cpi",
@@ -9928,6 +9928,12 @@
         "buy": 13379.39,
         "sell": 13748.47,
         "net": -369.08
+      },
+      {
+        "date": "2026-12-31",
+        "buy": 8812.41,
+        "sell": 7319.79,
+        "net": 1492.62
       }
     ],
     "source_name": "NSE",
@@ -9935,12 +9941,12 @@
     "scope": "Combined NSE, BSE and MSEI equity cash market",
     "unit": "₹ crore",
     "is_provisional": true,
-    "last_checked_at": "2026-12-30T23:37:16.570642+00:00",
-    "last_success_at": "2026-12-30T23:37:16.570642+00:00",
+    "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
+    "last_success_at": "2026-12-31T21:17:12.868877+00:00",
     "error": null,
     "status": "available",
     "coverage_start": "2025-11-03",
-    "coverage_end": "2026-12-30",
+    "coverage_end": "2026-12-31",
     "refresh_status": "success",
     "data_url": "https://www.nseindia.com/api/fiidiiTradeReact",
     "history_source_url": "https://groww.in/fii-dii-data",
@@ -9964,7 +9970,8 @@
       "2026-01",
       "2026-02",
       "2026-04",
-      "2026-12"
+      "2026-12",
+      "2027-01"
     ],
     "history_missing_months": [
       "2025-11",
@@ -9972,7 +9979,8 @@
       "2026-01",
       "2026-02",
       "2026-04",
-      "2026-12"
+      "2026-12",
+      "2027-01"
     ],
     "history_missing_dates": [
       "2026-01-01",
@@ -10001,14 +10009,15 @@
     "history_requested_start": "2025-11-01",
     "history_last_requested_start": "2026-11-01",
     "history_errors": [
-      "2026-12: historical source returned no daily observations"
+      "2026-12: historical source returned no daily observations",
+      "2027-01: historical source returned no daily observations"
     ]
   },
   "sources": {
     "npp_monthly_generation": {
       "status": "success",
-      "last_checked_at": "2026-12-30T23:37:16.570642+00:00",
-      "last_success_at": "2026-12-30T23:37:16.570642+00:00",
+      "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
+      "last_success_at": "2026-12-31T21:17:12.868877+00:00",
       "last_successful_period": "2026-11",
       "error": null
     },
@@ -10021,39 +10030,39 @@
     },
     "oea_core_industries": {
       "status": "success",
-      "last_checked_at": "2026-12-30T23:37:16.570642+00:00",
-      "last_success_at": "2026-12-30T23:37:16.570642+00:00",
+      "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
+      "last_success_at": "2026-12-31T21:17:12.868877+00:00",
       "last_successful_period": "2026-10",
       "error": null
     },
     "jll_residential_sales": {
       "status": "success",
-      "last_checked_at": "2026-12-30T23:37:16.570642+00:00",
-      "last_success_at": "2026-12-30T23:37:16.570642+00:00",
+      "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
+      "last_success_at": "2026-12-31T21:17:12.868877+00:00",
       "last_successful_period": "2026-Q3",
       "error": null
     },
     "vahan_vehicle_registrations": {
-      "status": "success",
-      "last_checked_at": "2026-12-30T23:37:16.570642+00:00",
+      "status": "failed",
+      "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
       "last_success_at": "2026-12-30T23:37:16.570642+00:00",
       "last_successful_period": "2026-11",
-      "error": null
+      "error": "ValueError: VAHAN public response omitted requested years: [2027]"
     },
     "mospi_cpi": {
       "status": "success",
-      "last_checked_at": "2026-12-30T23:37:16.570642+00:00",
-      "last_success_at": "2026-12-30T23:37:16.570642+00:00",
+      "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
+      "last_success_at": "2026-12-31T21:17:12.868877+00:00",
       "last_successful_period": "2026-11",
       "error": null
     },
     "nse_fii_flows": {
       "status": "success",
-      "last_checked_at": "2026-12-30T23:37:16.570642+00:00",
-      "last_success_at": "2026-12-30T23:37:16.570642+00:00",
-      "last_successful_period": "2026-12-30",
+      "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
+      "last_success_at": "2026-12-31T21:17:12.868877+00:00",
+      "last_successful_period": "2026-12-31",
       "error": null
     }
   },
-  "update_status": "success"
+  "update_status": "partial"
 }
