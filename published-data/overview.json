@@ -855,12 +855,12 @@
     {
       "metric_code": "two_wheeler_sales",
       "title": "Two-wheeler sales",
-      "latest_period": "2026-11",
-      "latest_value": 3399132.0,
+      "latest_period": "2026-12",
+      "latest_value": 1726377.0,
       "unit": "units",
-      "change_prev": 45.44,
+      "change_prev": -49.22,
       "change_prev_unit": "percent",
-      "change_yoy": 28.46,
+      "change_yoy": 23.7,
       "change_yoy_unit": "percent",
       "sparkline": [
         {
@@ -1105,67 +1105,71 @@
         },
         {
           "period": "2026-01",
-          "value": 1925367.0
+          "value": 1925437.0
         },
         {
           "period": "2026-02",
-          "value": 1774427.0
+          "value": 1774513.0
         },
         {
           "period": "2026-03",
-          "value": 2028521.0
+          "value": 2028591.0
         },
         {
           "period": "2026-04",
-          "value": 1991863.0
+          "value": 1991895.0
         },
         {
           "period": "2026-05",
-          "value": 1863022.0
+          "value": 1863034.0
         },
         {
           "period": "2026-06",
-          "value": 1844110.0
+          "value": 1844126.0
         },
         {
           "period": "2026-07",
-          "value": 1832297.0
+          "value": 1832313.0
         },
         {
           "period": "2026-08",
-          "value": 1729304.0
+          "value": 1729332.0
         },
         {
           "period": "2026-09",
-          "value": 1804706.0
+          "value": 1804750.0
         },
         {
           "period": "2026-10",
-          "value": 2337065.0
+          "value": 2337192.0
         },
         {
           "period": "2026-11",
-          "value": 3399132.0
+          "value": 3399647.0
+        },
+        {
+          "period": "2026-12",
+          "value": 1726377.0
         }
       ],
       "source": "VAHAN registration proxy",
       "release_date": null,
-      "latest_retrieved_for": "2026-11-30",
+      "latest_retrieved_for": "2026-12-31",
       "segment": "domestic",
       "status": "available",
-      "status_note": "Latest source check failed; retained the last known figures.",
+      "status_note": null,
       "retrieval_skill": "vahan-dashboard",
-      "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+      "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
     },
     {
       "metric_code": "four_wheeler_sales",
       "title": "Four-wheeler sales",
-      "latest_period": "2026-11",
-      "latest_value": 530822.0,
+      "latest_period": "2026-12",
+      "latest_value": 508170.0,
       "unit": "units",
-      "change_prev": -6.02,
+      "change_prev": -4.33,
       "change_prev_unit": "percent",
-      "change_yoy": 1.24,
+      "change_yoy": 3.23,
       "change_yoy_unit": "percent",
       "sparkline": [
         {
@@ -1410,57 +1414,61 @@
         },
         {
           "period": "2026-01",
-          "value": 630458.0
+          "value": 630503.0
         },
         {
           "period": "2026-02",
-          "value": 473830.0
+          "value": 473893.0
         },
         {
           "period": "2026-03",
-          "value": 518313.0
+          "value": 518343.0
         },
         {
           "period": "2026-04",
-          "value": 472466.0
+          "value": 472485.0
         },
         {
           "period": "2026-05",
-          "value": 467469.0
+          "value": 467484.0
         },
         {
           "period": "2026-06",
-          "value": 489646.0
+          "value": 489662.0
         },
         {
           "period": "2026-07",
-          "value": 508494.0
+          "value": 508516.0
         },
         {
           "period": "2026-08",
-          "value": 467293.0
+          "value": 467308.0
         },
         {
           "period": "2026-09",
-          "value": 482579.0
+          "value": 482610.0
         },
         {
           "period": "2026-10",
-          "value": 564831.0
+          "value": 564932.0
         },
         {
           "period": "2026-11",
-          "value": 530822.0
+          "value": 531166.0
+        },
+        {
+          "period": "2026-12",
+          "value": 508170.0
         }
       ],
       "source": "VAHAN registration proxy",
       "release_date": null,
-      "latest_retrieved_for": "2026-11-30",
+      "latest_retrieved_for": "2026-12-31",
       "segment": "domestic",
       "status": "available",
-      "status_note": "Latest source check failed; retained the last known figures.",
+      "status_note": null,
       "retrieval_skill": "vahan-dashboard",
-      "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+      "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
     },
     {
       "metric_code": "cpi_headline",
@@ -1504,5 +1512,5 @@
       "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
     }
   ],
-  "summary": "Power softened, cement is accelerating, housing remains firm, two-wheelers improved, four-wheelers softened, inflation ticked up."
+  "summary": "Power softened, cement is accelerating, housing remains firm, two-wheelers softened, four-wheelers softened, inflation ticked up."
 }

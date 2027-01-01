@@ -41,13 +41,13 @@
   },
   {
     "dataset_code": "vahan_vehicle_registrations",
-    "status": "failed",
-    "last_successful_period": "2026-11",
+    "status": "success",
+    "last_successful_period": "2026-12",
     "last_release_date": null,
     "cadence": "monthly",
     "next_expected_window": "based on release_lag_days metadata",
-    "observations_emitted": 0,
-    "error_message": "ValueError: VAHAN public response omitted requested years: [2027]"
+    "observations_emitted": 24,
+    "error_message": null
   },
   {
     "dataset_code": "mospi_cpi",

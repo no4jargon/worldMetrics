@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T21:17:12.868877+00:00",
-  "last_attempt_at": "2026-12-31T21:17:12.868877+00:00",
-  "last_success_at": "2026-12-31T21:17:12.868877+00:00",
+  "generated_at": "2027-01-01T21:39:26.756976+00:00",
+  "last_attempt_at": "2027-01-01T21:39:26.756976+00:00",
+  "last_success_at": "2027-01-01T21:39:26.756976+00:00",
   "overview": {
     "cards": [
       {
@@ -860,12 +860,12 @@
       {
         "metric_code": "two_wheeler_sales",
         "title": "Two-wheeler sales",
-        "latest_period": "2026-11",
-        "latest_value": 3399132.0,
+        "latest_period": "2026-12",
+        "latest_value": 1726377.0,
         "unit": "units",
-        "change_prev": 45.44,
+        "change_prev": -49.22,
         "change_prev_unit": "percent",
-        "change_yoy": 28.46,
+        "change_yoy": 23.7,
         "change_yoy_unit": "percent",
         "sparkline": [
           {
@@ -1110,67 +1110,71 @@
           },
           {
             "period": "2026-01",
-            "value": 1925367.0
+            "value": 1925437.0
           },
           {
             "period": "2026-02",
-            "value": 1774427.0
+            "value": 1774513.0
           },
           {
             "period": "2026-03",
-            "value": 2028521.0
+            "value": 2028591.0
           },
           {
             "period": "2026-04",
-            "value": 1991863.0
+            "value": 1991895.0
           },
           {
             "period": "2026-05",
-            "value": 1863022.0
+            "value": 1863034.0
           },
           {
             "period": "2026-06",
-            "value": 1844110.0
+            "value": 1844126.0
           },
           {
             "period": "2026-07",
-            "value": 1832297.0
+            "value": 1832313.0
           },
           {
             "period": "2026-08",
-            "value": 1729304.0
+            "value": 1729332.0
           },
           {
             "period": "2026-09",
-            "value": 1804706.0
+            "value": 1804750.0
           },
           {
             "period": "2026-10",
-            "value": 2337065.0
+            "value": 2337192.0
           },
           {
             "period": "2026-11",
-            "value": 3399132.0
+            "value": 3399647.0
+          },
+          {
+            "period": "2026-12",
+            "value": 1726377.0
           }
         ],
         "source": "VAHAN registration proxy",
         "release_date": null,
-        "latest_retrieved_for": "2026-11-30",
+        "latest_retrieved_for": "2026-12-31",
         "segment": "domestic",
         "status": "available",
-        "status_note": "Latest source check failed; retained the last known figures.",
+        "status_note": null,
         "retrieval_skill": "vahan-dashboard",
-        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
       {
         "metric_code": "four_wheeler_sales",
         "title": "Four-wheeler sales",
-        "latest_period": "2026-11",
-        "latest_value": 530822.0,
+        "latest_period": "2026-12",
+        "latest_value": 508170.0,
         "unit": "units",
-        "change_prev": -6.02,
+        "change_prev": -4.33,
         "change_prev_unit": "percent",
-        "change_yoy": 1.24,
+        "change_yoy": 3.23,
         "change_yoy_unit": "percent",
         "sparkline": [
           {
@@ -1415,57 +1419,61 @@
           },
           {
             "period": "2026-01",
-            "value": 630458.0
+            "value": 630503.0
           },
           {
             "period": "2026-02",
-            "value": 473830.0
+            "value": 473893.0
           },
           {
             "period": "2026-03",
-            "value": 518313.0
+            "value": 518343.0
           },
           {
             "period": "2026-04",
-            "value": 472466.0
+            "value": 472485.0
           },
           {
             "period": "2026-05",
-            "value": 467469.0
+            "value": 467484.0
           },
           {
             "period": "2026-06",
-            "value": 489646.0
+            "value": 489662.0
           },
           {
             "period": "2026-07",
-            "value": 508494.0
+            "value": 508516.0
           },
           {
             "period": "2026-08",
-            "value": 467293.0
+            "value": 467308.0
           },
           {
             "period": "2026-09",
-            "value": 482579.0
+            "value": 482610.0
           },
           {
             "period": "2026-10",
-            "value": 564831.0
+            "value": 564932.0
           },
           {
             "period": "2026-11",
-            "value": 530822.0
+            "value": 531166.0
+          },
+          {
+            "period": "2026-12",
+            "value": 508170.0
           }
         ],
         "source": "VAHAN registration proxy",
         "release_date": null,
-        "latest_retrieved_for": "2026-11-30",
+        "latest_retrieved_for": "2026-12-31",
         "segment": "domestic",
         "status": "available",
-        "status_note": "Latest source check failed; retained the last known figures.",
+        "status_note": null,
         "retrieval_skill": "vahan-dashboard",
-        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
       {
         "metric_code": "cpi_headline",
@@ -1509,7 +1517,7 @@
         "source_url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
       }
     ],
-    "summary": "Power softened, cement is accelerating, housing remains firm, two-wheelers improved, four-wheelers softened, inflation ticked up."
+    "summary": "Power softened, cement is accelerating, housing remains firm, two-wheelers softened, four-wheelers softened, inflation ticked up."
   },
   "series": {
     "power_output_total": {
@@ -5303,7 +5311,7 @@
         "points": [],
         "source": "VAHAN registration proxy",
         "status": "missing",
-        "status_note": "Connector failed: ValueError: VAHAN public response omitted requested years: [2027] Use /skill:vahan-dashboard for the manual VAHAN retrieval workflow.",
+        "status_note": "Connector ran, but emitted no observation for this metric. Use /skill:vahan-dashboard for the manual VAHAN retrieval workflow.",
         "retrieval_skill": "vahan-dashboard",
         "source_url": "https://vahan.parivahan.gov.in/vahan4dashboard/"
       }
@@ -5555,54 +5563,58 @@
           },
           {
             "period": "2026-01",
-            "value": 1925367.0
+            "value": 1925437.0
           },
           {
             "period": "2026-02",
-            "value": 1774427.0
+            "value": 1774513.0
           },
           {
             "period": "2026-03",
-            "value": 2028521.0
+            "value": 2028591.0
           },
           {
             "period": "2026-04",
-            "value": 1991863.0
+            "value": 1991895.0
           },
           {
             "period": "2026-05",
-            "value": 1863022.0
+            "value": 1863034.0
           },
           {
             "period": "2026-06",
-            "value": 1844110.0
+            "value": 1844126.0
           },
           {
             "period": "2026-07",
-            "value": 1832297.0
+            "value": 1832313.0
           },
           {
             "period": "2026-08",
-            "value": 1729304.0
+            "value": 1729332.0
           },
           {
             "period": "2026-09",
-            "value": 1804706.0
+            "value": 1804750.0
           },
           {
             "period": "2026-10",
-            "value": 2337065.0
+            "value": 2337192.0
           },
           {
             "period": "2026-11",
-            "value": 3399132.0
+            "value": 3399647.0
+          },
+          {
+            "period": "2026-12",
+            "value": 1726377.0
           }
         ],
         "source": "VAHAN registration proxy",
         "status": "available",
         "status_note": null,
         "retrieval_skill": "vahan-dashboard",
-        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
       "yoy": {
         "metric_code": "two_wheeler_sales",
@@ -5802,11 +5814,11 @@
           },
           {
             "period": "2026-01",
-            "value": 20.85
+            "value": 20.86
           },
           {
             "period": "2026-02",
-            "value": 25.55
+            "value": 25.56
           },
           {
             "period": "2026-03",
@@ -5834,7 +5846,7 @@
           },
           {
             "period": "2026-09",
-            "value": 34.06
+            "value": 34.07
           },
           {
             "period": "2026-10",
@@ -5842,14 +5854,18 @@
           },
           {
             "period": "2026-11",
-            "value": 28.46
+            "value": 28.48
+          },
+          {
+            "period": "2026-12",
+            "value": 23.7
           }
         ],
         "source": "VAHAN registration proxy",
         "status": "available",
         "status_note": null,
         "retrieval_skill": "vahan-dashboard",
-        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
       "indexed_100": {
         "metric_code": "two_wheeler_sales",
@@ -6105,7 +6121,7 @@
           },
           {
             "period": "2026-03",
-            "value": 142.46
+            "value": 142.47
           },
           {
             "period": "2026-04",
@@ -6129,22 +6145,26 @@
           },
           {
             "period": "2026-09",
-            "value": 126.74
+            "value": 126.75
           },
           {
             "period": "2026-10",
-            "value": 164.13
+            "value": 164.14
           },
           {
             "period": "2026-11",
-            "value": 238.72
+            "value": 238.75
+          },
+          {
+            "period": "2026-12",
+            "value": 121.24
           }
         ],
         "source": "VAHAN registration proxy",
         "status": "available",
         "status_note": null,
         "retrieval_skill": "vahan-dashboard",
-        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
       "change_prev_pct": {
         "metric_code": "two_wheeler_sales",
@@ -6388,7 +6408,7 @@
           },
           {
             "period": "2026-01",
-            "value": 37.96
+            "value": 37.97
           },
           {
             "period": "2026-02",
@@ -6408,7 +6428,7 @@
           },
           {
             "period": "2026-06",
-            "value": -1.02
+            "value": -1.01
           },
           {
             "period": "2026-07",
@@ -6428,14 +6448,18 @@
           },
           {
             "period": "2026-11",
-            "value": 45.44
+            "value": 45.46
+          },
+          {
+            "period": "2026-12",
+            "value": -49.22
           }
         ],
         "source": "VAHAN registration proxy",
         "status": "available",
         "status_note": null,
         "retrieval_skill": "vahan-dashboard",
-        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
       "rolling_3p_avg": {
         "metric_code": "two_wheeler_sales",
@@ -6675,54 +6699,58 @@
           },
           {
             "period": "2026-01",
-            "value": 1988994.67
+            "value": 1989018.0
           },
           {
             "period": "2026-02",
-            "value": 1698454.67
+            "value": 1698506.67
           },
           {
             "period": "2026-03",
-            "value": 1909438.33
+            "value": 1909513.67
           },
           {
             "period": "2026-04",
-            "value": 1931603.67
+            "value": 1931666.33
           },
           {
             "period": "2026-05",
-            "value": 1961135.33
+            "value": 1961173.33
           },
           {
             "period": "2026-06",
-            "value": 1899665.0
+            "value": 1899685.0
           },
           {
             "period": "2026-07",
-            "value": 1846476.33
+            "value": 1846491.0
           },
           {
             "period": "2026-08",
-            "value": 1801903.67
+            "value": 1801923.67
           },
           {
             "period": "2026-09",
-            "value": 1788769.0
+            "value": 1788798.33
           },
           {
             "period": "2026-10",
-            "value": 1957025.0
+            "value": 1957091.33
           },
           {
             "period": "2026-11",
-            "value": 2513634.33
+            "value": 2513863.0
+          },
+          {
+            "period": "2026-12",
+            "value": 2487738.67
           }
         ],
         "source": "VAHAN registration proxy",
         "status": "available",
         "status_note": null,
         "retrieval_skill": "vahan-dashboard",
-        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=TWO+WHEELER%28NT%29%2CTWO+WHEELER%28T%29%2CTWO+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       }
     },
     "four_wheeler_sales": {
@@ -6972,54 +7000,58 @@
           },
           {
             "period": "2026-01",
-            "value": 630458.0
+            "value": 630503.0
           },
           {
             "period": "2026-02",
-            "value": 473830.0
+            "value": 473893.0
           },
           {
             "period": "2026-03",
-            "value": 518313.0
+            "value": 518343.0
           },
           {
             "period": "2026-04",
-            "value": 472466.0
+            "value": 472485.0
           },
           {
             "period": "2026-05",
-            "value": 467469.0
+            "value": 467484.0
           },
           {
             "period": "2026-06",
-            "value": 489646.0
+            "value": 489662.0
           },
           {
             "period": "2026-07",
-            "value": 508494.0
+            "value": 508516.0
           },
           {
             "period": "2026-08",
-            "value": 467293.0
+            "value": 467308.0
           },
           {
             "period": "2026-09",
-            "value": 482579.0
+            "value": 482610.0
           },
           {
             "period": "2026-10",
-            "value": 564831.0
+            "value": 564932.0
           },
           {
             "period": "2026-11",
-            "value": 530822.0
+            "value": 531166.0
+          },
+          {
+            "period": "2026-12",
+            "value": 508170.0
           }
         ],
         "source": "VAHAN registration proxy",
         "status": "available",
         "status_note": null,
         "retrieval_skill": "vahan-dashboard",
-        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
       "yoy": {
         "metric_code": "four_wheeler_sales",
@@ -7219,15 +7251,15 @@
           },
           {
             "period": "2026-01",
-            "value": 12.78
+            "value": 12.79
           },
           {
             "period": "2026-02",
-            "value": 29.29
+            "value": 29.3
           },
           {
             "period": "2026-03",
-            "value": 23.59
+            "value": 23.6
           },
           {
             "period": "2026-04",
@@ -7239,15 +7271,15 @@
           },
           {
             "period": "2026-06",
-            "value": 31.66
+            "value": 31.67
           },
           {
             "period": "2026-07",
-            "value": 25.01
+            "value": 25.02
           },
           {
             "period": "2026-08",
-            "value": 16.23
+            "value": 16.24
           },
           {
             "period": "2026-09",
@@ -7255,18 +7287,22 @@
           },
           {
             "period": "2026-10",
-            "value": -10.05
+            "value": -10.04
           },
           {
             "period": "2026-11",
-            "value": 1.24
+            "value": 1.3
+          },
+          {
+            "period": "2026-12",
+            "value": 3.23
           }
         ],
         "source": "VAHAN registration proxy",
         "status": "available",
         "status_note": null,
         "retrieval_skill": "vahan-dashboard",
-        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
       "indexed_100": {
         "metric_code": "four_wheeler_sales",
@@ -7514,15 +7550,15 @@
           },
           {
             "period": "2026-01",
-            "value": 153.94
+            "value": 153.95
           },
           {
             "period": "2026-02",
-            "value": 115.7
+            "value": 115.71
           },
           {
             "period": "2026-03",
-            "value": 126.56
+            "value": 126.57
           },
           {
             "period": "2026-04",
@@ -7530,7 +7566,7 @@
           },
           {
             "period": "2026-05",
-            "value": 114.14
+            "value": 114.15
           },
           {
             "period": "2026-06",
@@ -7538,30 +7574,34 @@
           },
           {
             "period": "2026-07",
-            "value": 124.16
+            "value": 124.17
           },
           {
             "period": "2026-08",
-            "value": 114.1
+            "value": 114.11
           },
           {
             "period": "2026-09",
-            "value": 117.83
+            "value": 117.84
           },
           {
             "period": "2026-10",
-            "value": 137.92
+            "value": 137.94
           },
           {
             "period": "2026-11",
-            "value": 129.61
+            "value": 129.7
+          },
+          {
+            "period": "2026-12",
+            "value": 124.08
           }
         ],
         "source": "VAHAN registration proxy",
         "status": "available",
         "status_note": null,
         "retrieval_skill": "vahan-dashboard",
-        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
       "change_prev_pct": {
         "metric_code": "four_wheeler_sales",
@@ -7805,7 +7845,7 @@
           },
           {
             "period": "2026-01",
-            "value": 28.08
+            "value": 28.09
           },
           {
             "period": "2026-02",
@@ -7813,7 +7853,7 @@
           },
           {
             "period": "2026-03",
-            "value": 9.39
+            "value": 9.38
           },
           {
             "period": "2026-04",
@@ -7841,18 +7881,22 @@
           },
           {
             "period": "2026-10",
-            "value": 17.04
+            "value": 17.06
           },
           {
             "period": "2026-11",
-            "value": -6.02
+            "value": -5.98
+          },
+          {
+            "period": "2026-12",
+            "value": -4.33
           }
         ],
         "source": "VAHAN registration proxy",
         "status": "available",
         "status_note": null,
         "retrieval_skill": "vahan-dashboard",
-        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       },
       "rolling_3p_avg": {
         "metric_code": "four_wheeler_sales",
@@ -8092,54 +8136,58 @@
           },
           {
             "period": "2026-01",
-            "value": 549011.33
+            "value": 549026.33
           },
           {
             "period": "2026-02",
-            "value": 532178.67
+            "value": 532214.67
           },
           {
             "period": "2026-03",
-            "value": 540867.0
+            "value": 540913.0
           },
           {
             "period": "2026-04",
-            "value": 488203.0
+            "value": 488240.33
           },
           {
             "period": "2026-05",
-            "value": 486082.67
+            "value": 486104.0
           },
           {
             "period": "2026-06",
-            "value": 476527.0
+            "value": 476543.67
           },
           {
             "period": "2026-07",
-            "value": 488536.33
+            "value": 488554.0
           },
           {
             "period": "2026-08",
-            "value": 488477.67
+            "value": 488495.33
           },
           {
             "period": "2026-09",
-            "value": 486122.0
+            "value": 486144.67
           },
           {
             "period": "2026-10",
-            "value": 504901.0
+            "value": 504950.0
           },
           {
             "period": "2026-11",
-            "value": 526077.33
+            "value": 526236.0
+          },
+          {
+            "period": "2026-12",
+            "value": 534756.0
           }
         ],
         "source": "VAHAN registration proxy",
         "status": "available",
         "status_note": null,
         "retrieval_skill": "vahan-dashboard",
-        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2025&toYear=2026&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
+        "source_url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/vahanYearWiseRegistrationComparisonChart?fromYear=2026&toYear=2027&stateCode=&rtoCode=0&vehicleClasses=&vehicleSubCategories=LIGHT+MOTOR+VEHICLE%2CMEDIUM+MOTOR+VEHICLE%2CHEAVY+MOTOR+VEHICLE%2CFOUR+WHEELER+%28Invalid+Carriage%29&timePeriod=0&vehicleCategoryGroup=&vehicleType="
       }
     },
     "cpi_headline": {
@@ -8414,13 +8462,13 @@
     },
     {
       "dataset_code": "vahan_vehicle_registrations",
-      "status": "failed",
-      "last_successful_period": "2026-11",
+      "status": "success",
+      "last_successful_period": "2026-12",
       "last_release_date": null,
       "cadence": "monthly",
       "next_expected_window": "based on release_lag_days metadata",
-      "observations_emitted": 0,
-      "error_message": "ValueError: VAHAN public response omitted requested years: [2027]"
+      "observations_emitted": 24,
+      "error_message": null
     },
     {
       "dataset_code": "mospi_cpi",
@@ -9934,6 +9982,12 @@
         "buy": 8812.41,
         "sell": 7319.79,
         "net": 1492.62
+      },
+      {
+        "date": "2027-01-01",
+        "buy": 1312.25,
+        "sell": 1995.9,
+        "net": -683.65
       }
     ],
     "source_name": "NSE",
@@ -9941,12 +9995,12 @@
     "scope": "Combined NSE, BSE and MSEI equity cash market",
     "unit": "₹ crore",
     "is_provisional": true,
-    "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
-    "last_success_at": "2026-12-31T21:17:12.868877+00:00",
+    "last_checked_at": "2027-01-01T21:39:26.756976+00:00",
+    "last_success_at": "2027-01-01T21:39:26.756976+00:00",
     "error": null,
     "status": "available",
     "coverage_start": "2025-11-03",
-    "coverage_end": "2026-12-31",
+    "coverage_end": "2027-01-01",
     "refresh_status": "success",
     "data_url": "https://www.nseindia.com/api/fiidiiTradeReact",
     "history_source_url": "https://groww.in/fii-dii-data",
@@ -10016,8 +10070,8 @@
   "sources": {
     "npp_monthly_generation": {
       "status": "success",
-      "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
-      "last_success_at": "2026-12-31T21:17:12.868877+00:00",
+      "last_checked_at": "2027-01-01T21:39:26.756976+00:00",
+      "last_success_at": "2027-01-01T21:39:26.756976+00:00",
       "last_successful_period": "2026-11",
       "error": null
     },
@@ -10030,39 +10084,39 @@
     },
     "oea_core_industries": {
       "status": "success",
-      "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
-      "last_success_at": "2026-12-31T21:17:12.868877+00:00",
+      "last_checked_at": "2027-01-01T21:39:26.756976+00:00",
+      "last_success_at": "2027-01-01T21:39:26.756976+00:00",
       "last_successful_period": "2026-10",
       "error": null
     },
     "jll_residential_sales": {
       "status": "success",
-      "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
-      "last_success_at": "2026-12-31T21:17:12.868877+00:00",
+      "last_checked_at": "2027-01-01T21:39:26.756976+00:00",
+      "last_success_at": "2027-01-01T21:39:26.756976+00:00",
       "last_successful_period": "2026-Q3",
       "error": null
     },
     "vahan_vehicle_registrations": {
-      "status": "failed",
-      "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
-      "last_success_at": "2026-12-30T23:37:16.570642+00:00",
-      "last_successful_period": "2026-11",
-      "error": "ValueError: VAHAN public response omitted requested years: [2027]"
+      "status": "success",
+      "last_checked_at": "2027-01-01T21:39:26.756976+00:00",
+      "last_success_at": "2027-01-01T21:39:26.756976+00:00",
+      "last_successful_period": "2026-12",
+      "error": null
     },
     "mospi_cpi": {
       "status": "success",
-      "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
-      "last_success_at": "2026-12-31T21:17:12.868877+00:00",
+      "last_checked_at": "2027-01-01T21:39:26.756976+00:00",
+      "last_success_at": "2027-01-01T21:39:26.756976+00:00",
       "last_successful_period": "2026-11",
       "error": null
     },
     "nse_fii_flows": {
       "status": "success",
-      "last_checked_at": "2026-12-31T21:17:12.868877+00:00",
-      "last_success_at": "2026-12-31T21:17:12.868877+00:00",
-      "last_successful_period": "2026-12-31",
+      "last_checked_at": "2027-01-01T21:39:26.756976+00:00",
+      "last_success_at": "2027-01-01T21:39:26.756976+00:00",
+      "last_successful_period": "2027-01-01",
       "error": null
     }
   },
-  "update_status": "partial"
+  "update_status": "success"
 }
